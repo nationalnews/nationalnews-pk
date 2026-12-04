@@ -1,15 +1,15 @@
 {
-  "runAt": "2026-12-04T03:52:19.253Z",
+  "runAt": "2026-12-04T19:34:52.744Z",
   "sourceResults": [
     {
       "source": "Dawn News",
-      "ok": true,
-      "items": 27
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "The News International",
-      "ok": true,
-      "items": 50
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "Geo News",
@@ -19,12 +19,12 @@
     {
       "source": "BBC News — World",
       "ok": true,
-      "items": 38
+      "items": 36
     },
     {
       "source": "BBC News — Business",
       "ok": true,
-      "items": 58
+      "items": 54
     },
     {
       "source": "Al Jazeera — All",
@@ -32,11 +32,11 @@
       "items": 25
     }
   ],
-  "freshCandidates": 208,
+  "freshCandidates": 124,
   "totalQueued": 120,
   "safety": {
     "policyVersion": 1,
     "blockedDropped": 0,
-    "reviewFlagged": 36
+    "reviewFlagged": 12
   }
 }
