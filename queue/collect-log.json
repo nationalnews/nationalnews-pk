@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-07T12:36:42.472Z",
+  "runAt": "2026-12-08T13:54:22.702Z",
   "sourceResults": [
     {
       "source": "Dawn News",
@@ -19,12 +19,12 @@
     {
       "source": "BBC News — World",
       "ok": true,
-      "items": 33
+      "items": 26
     },
     {
       "source": "BBC News — Business",
       "ok": true,
-      "items": 50
+      "items": 51
     },
     {
       "source": "Al Jazeera — All",
@@ -32,11 +32,11 @@
       "items": 25
     }
   ],
-  "freshCandidates": 195,
+  "freshCandidates": 185,
   "totalQueued": 120,
   "safety": {
     "policyVersion": 1,
     "blockedDropped": 0,
-    "reviewFlagged": 34
+    "reviewFlagged": 33
   }
 }
