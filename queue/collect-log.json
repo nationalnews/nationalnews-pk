@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-16T13:55:53.693Z",
+  "runAt": "2026-12-17T09:12:58.089Z",
   "sourceResults": [
     {
       "source": "Dawn News",
@@ -19,7 +19,7 @@
     {
       "source": "BBC News — World",
       "ok": true,
-      "items": 29
+      "items": 33
     },
     {
       "source": "BBC News — Business",
@@ -37,6 +37,6 @@
   "safety": {
     "policyVersion": 1,
     "blockedDropped": 1,
-    "reviewFlagged": 36
+    "reviewFlagged": 35
   }
 }
