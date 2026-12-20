@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-20T08:58:10.058Z",
+  "runAt": "2026-12-20T15:56:34.109Z",
   "sourceResults": [
     {
       "source": "Dawn News",
@@ -32,11 +32,11 @@
       "items": 25
     }
   ],
-  "freshCandidates": 189,
+  "freshCandidates": 190,
   "totalQueued": 120,
   "safety": {
     "policyVersion": 1,
     "blockedDropped": 0,
-    "reviewFlagged": 32
+    "reviewFlagged": 31
   }
 }
