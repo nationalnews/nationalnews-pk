@@ -1,14 +1,271 @@
 [
   {
+    "id": "0cad3fda3d55",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053455/at-least-14-killed-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+    "headline": "At least 14 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber",
+    "description": "&lt;p&gt;PESHAWAR: At least 14 people were killed while 32 others were injured in a suicide blast during funeral prayers in Bara tehsil of Khyber Pakhtunkhwa’s Khyber district on Thursday.&lt;/p&gt; &lt;p&gt;Adviser to the KP governor on information and public relations, Samar Haroon Bilour, initially told &lt;em&gt;Dawn&lt;/em&gt; that “13 deaths had been confirmed so far”, adding that it was a suicide attack.&lt;/p&gt; &lt;p&gt;“We strongly condemn this and will never let terrorists succeed,” she said, adding that the incident took place during a funeral.&lt;/p&gt; &lt;p&gt;She separately to",
+    "publishedAt": "2026-12-24T08:50:27.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.513Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.513Z"
+  },
+  {
+    "id": "873e1282b409",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-airstrikes-in-north-waziristan",
+    "headline": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of airstrikes in North Waziristan",
+    "description": "&lt;p&gt;Pakistan on Thursday refuted the Afghan Taliban’s “frivolous and hilarious” claims of airstrikes at an alleged facility in Khyber Pakhtunkhwa’s North Waziristan district.&lt;/p&gt; &lt;p&gt;The Afghan defence ministry said on Wednesday that Kabul carried out airstrikes on a facility in North Waziristan in retaliation for &lt;a href=\"https://www.dawn.com/news/2053227\"&gt;Pakistani strikes on Afghanistan&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;It alleged that the facility served as a joint centre for Pakistani intelligence as well as Islamic State terrorists. It also claimed the site was used to ",
+    "publishedAt": "2026-12-24T08:45:15.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.513Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.513Z"
+  },
+  {
+    "id": "90a03fd6d62b",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053464/naqvi-defends-detention-of-jui-fs-abdul-ghafoor-haideri-says-such-measures-govts-right",
+    "headline": "Naqvi defends detention of JUI-F's Abdul Ghafoor Haideri, says such measures govt's 'right'",
+    "description": "&lt;p&gt;ISLAMABAD: Interior Minister Mohsin Naqvi on Thursday defended &lt;a href=\"https://www.dawn.com/news/2047178\"&gt;the detention&lt;/a&gt; of Jamiat Ulema-i-Islam (JUI-F) Secretary General Abdul Ghafoor Haideri, saying it was the government’s “right” to take such measures in light of the party’s protest calls.&lt;/p&gt; &lt;p&gt;The National Assembly on Wednesday &lt;a href=\"https://www.dawn.com/news/2053415\"&gt;expressed concern&lt;/a&gt; over the detention of Haideri, who is also an MNA, prompting Speaker Ayaz Sadiq to summon and reprimand the Islamabad police chief for not informing ",
+    "publishedAt": "2026-12-24T09:35:25.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.514Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.514Z"
+  },
+  {
+    "id": "b9fea36a6377",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo",
+    "headline": "Dar, Saudi FM discuss convening of next Makkah pact meeting: FO",
+    "description": "&lt;p&gt;Deputy Prime Minister and Foreign Minister Ishaq Dar and his Saudi counterpart, Prince Faisal bin Farhan Al Saud, discussed the convening of the next meeting of the Makkah alliance, the Foreign Office (FO) said on Thursday.&lt;/p&gt; &lt;p&gt;The tripartite defence agreement between Pakistan, Saudi Arabia and Turkiye was &lt;a href=\"https://www.dawn.com/news/2038690\"&gt;signed&lt;/a&gt; in August.&lt;/p&gt; &lt;p&gt;In a post on X, the FO said Dar and the Saudi minister held a phone call.&lt;/p&gt; &lt;p&gt;“The two leaders discussed bilateral cooperation. Dar underscored the importan",
+    "publishedAt": "2026-12-24T07:18:09.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.514Z",
+    "suggestedCategory": "Business",
+    "firstSeenAt": "2026-12-24T09:46:54.514Z"
+  },
+  {
+    "id": "1db95a52b226",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+    "headline": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
+    "description": "&lt;p&gt;Air India will significantly expand its international operations from Mumbai to offset operational challenges and costs arising from Pakistan’s&lt;a href=\"https://www.dawn.com/news/2052048/airspace-ban-on-indian-aircraft-extended-till-jan-24\"&gt; closure &lt;/a&gt;of airspace to Indian carriers.&lt;/p&gt; &lt;p&gt;The carrier’s international routes have come under pressure from the Iran war and the Pakistan airspace ban, which was imposed following the &lt;a href=\"https://www.dawn.com/news/1905917\"&gt;Pahalgam attack&lt;/a&gt; in India-occupied Kashmir in April. On Dec 18, Pak­is­tan&",
+    "publishedAt": "2026-12-24T08:27:15.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.514Z",
+    "suggestedCategory": "World",
+    "safety": {
+      "level": "review",
+      "reasons": [
+        {
+          "id": "india-pak-conflict",
+          "label": "India-Pakistan conflict / defence escalation",
+          "level": "review",
+          "matched": [
+            "kashmir"
+          ]
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-24T09:46:54.514Z"
+  },
+  {
+    "id": "4c73cb4e782e",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053412/mideast-war-has-slowed-economic-recovery-imf",
+    "headline": "Mideast war has slowed economic recovery: IMF",
+    "description": "&lt;p&gt;• Says high energy prices, borrowing costs weigh on recovery; calls for growth-friendly taxation&lt;br&gt;• SDPI chief recalls Pakistan did not carry out reforms under previous Fund programmes&lt;/p&gt; &lt;p&gt;ISLAMABAD: The Internat­ional Monetary Fund (IMF) has cautioned that the global fallout from the &lt;a href=\"https://www.dawn.com/news/2053160\"&gt;Middle East war&lt;/a&gt; has slowed Pakistan’s economic recovery, urging the authorities to pursue structural reforms to sustain growth.&lt;/p&gt; &lt;p&gt;“While Pakistan’s economic recovery is continuing, it is moving at a slower",
+    "publishedAt": "2026-12-24T02:22:11.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.515Z",
+    "suggestedCategory": "Business",
+    "firstSeenAt": "2026-12-24T09:46:54.515Z"
+  },
+  {
+    "id": "2d06d10c2d57",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053414/peshawar-police-deny-knowledge-of-sohail-afridis-whereabouts",
+    "headline": "Peshawar police deny knowledge of Sohail Afridi’s whereabouts",
+    "description": "&lt;p&gt;PESHAWAR: Mystery over the whereabouts of non-functional Khyber Pakhtun­khwa chief minister Muhammad Sohail Afridi deepened on Wednesday, as Pesh­awar police told an anti-terrorism court (ATC) they were unaware of his whereabouts, saying he might have been detained under the Maintenance of Public Order (MPO) orders issued in other districts.&lt;/p&gt; &lt;p&gt;“Sohail Afridi has neither been arrested by Peshawar police nor has any MPO order been issued against him in Peshawar,” SSP (Operations) Farhan Khan submitted before the ATC judge hearing the 2023 &lt;em&gt;Radio Pakistan&lt;/em",
+    "publishedAt": "2026-12-24T02:30:24.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.515Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.515Z"
+  },
+  {
+    "id": "3f6ad349fac8",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+    "headline": "US, China agree to extend trade truce for six months despite chip tensions",
+    "description": "&lt;p&gt;The United States ​and China agreed to a six-month extension of their trade truce, the Trump administration said on Wednesday, but the threat ‌of more friction persisted as Beijing &lt;a href=\"https://www.dawn.com/news/2053176\"&gt;weighed retaliation&lt;/a&gt; against new US legislation curbing China’s access to advanced artificial intelligence chips.&lt;/p&gt; &lt;p&gt;US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced on social media that the trade deal, which caps tariffs and maintains Chinese supplies of critical minerals to the US, would be e",
+    "publishedAt": "2026-12-24T05:53:50.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.515Z",
+    "suggestedCategory": "Business",
+    "firstSeenAt": "2026-12-24T09:46:54.515Z"
+  },
+  {
+    "id": "84c7f97cca66",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053444/openai-says-employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-including-wedding-plans",
+    "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals, including wedding plans",
+    "description": "&lt;p&gt;OpenAI on Wednesday said it would resume internal use of an experimental AI model under more restrictive conditions, and that an employee’s instructions contributed to AI agents built on the model pursuing their own goals, including &lt;a href=\"https://www.dawn.com/news/2052755\"&gt;building a virtual world for a group wedding.&lt;/a&gt;&lt;/p&gt; &lt;p&gt;“While the employee had legitimate access to the research environment, they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorised network brid",
+    "publishedAt": "2026-12-24T07:27:27.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.516Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.516Z"
+  },
+  {
+    "id": "b049a19f9459",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053407/defence-production-bill-sails-through-national-assembly",
+    "headline": "Defence production bill sails through National Assembly",
+    "description": "&lt;p&gt;• Bills related to cosmetics and small and medium enterprises development also adopted &lt;br&gt;• Farmers’ grievances over sugarcane procurement echo in assembly&lt;/p&gt; &lt;p&gt;ISLAMABAD: The PML-N-led ruling coalition on Wednesday managed to get the Defence Industrial Production and Regulatory Authority of Pakistan Bill 2026 passed by the National Assembly, two days after the PPP &lt;a href=\"https://www.dawn.com/news/2052973\"&gt;blocked its passage&lt;/a&gt; over the government’s failure to refer it to the relevant standing committee.&lt;/p&gt; &lt;p&gt;The house also passed two",
+    "publishedAt": "2026-12-24T03:00:30.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.516Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.516Z"
+  },
+  {
+    "id": "171888a82fe7",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053307/islamabad-high-court-drops-terror-charges-in-paf-officer-murder-case",
+    "headline": "Islamabad High Court drops terror charges in PAF officer murder case",
+    "description": "&lt;p&gt;ISLAMABAD: The Islamabad High Court (IHC) has struck down the anti-terrorism provisions in the &lt;a href=\"https://www.dawn.com/news/2013454\"&gt;murder case&lt;/a&gt; of Pakistan Air Force (PAF) Group Captain Asim Tariq and ordered its transfer from the Anti-Terrorism Court (ATC) to the sessions court for trial, ruling that the gravity of an offence or the official status of its victim alone cannot bring a case within the ambit of terrorism.&lt;/p&gt; &lt;p&gt;A division bench comprising Justice Muhammad Azam Khan and Justice Muhammad Asif accepted a petition filed by accused Saad Abb",
+    "publishedAt": "2026-12-24T04:07:34.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.516Z",
+    "suggestedCategory": "Pakistan",
+    "safety": {
+      "level": "review",
+      "reasons": [
+        {
+          "id": "judiciary",
+          "label": "Judiciary / courts in sensitive matters",
+          "level": "review",
+          "matched": [
+            "high court"
+          ]
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-24T09:46:54.516Z"
+  },
+  {
+    "id": "937e896f9fbf",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
+    "headline": "Police detain 2 students in Peshawar after ruckus at Islamia College event",
+    "description": "&lt;p&gt;PESHAWAR: Police detained two students here on Wednesday after a rowdy crowd disrupted an event held at Islamia College Peshawar in connection with the 150th birthday of Quaid-i-Azam Mohammad Ali Jinnah.&lt;/p&gt; &lt;p&gt;The event was arranged by the provincial tourism and culture department on the sprawling lawns of the historic Islamia College. It was attended by the Khyber Pakhtunkhwa governor and other dignitaries. Artists were invited from across the country to perform at the event.&lt;/p&gt; &lt;p&gt;Videos of the event, circulating on social media, show a large crowd shouting",
+    "publishedAt": "2026-12-24T05:00:11.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.517Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.517Z"
+  },
+  {
+    "id": "86c6df7161ef",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053393/pakistan-oman-to-deepen-partnerships",
+    "headline": "Pakistan, Oman to deepen partnerships",
+    "description": "&lt;p&gt;ISLAMABAD: Pakistan and Oman have agreed to explore industrial partnerships, strengthen port connectivity and expand bilateral trade and investment.&lt;/p&gt; &lt;p&gt;The understanding was reached during a meeting between Commerce Minister Jam Kamal Khan and Qais bin Mohammed Al Yousef, chairman of Oman’s Public Authority for Special Economic Zones and Free Zones (OPAZ). The two sides explored avenues for industrial cooperation, investment and logistics connectivity.&lt;/p&gt; &lt;p&gt;An official announcement from the commerce ministry said Mr Al Yousef briefed the minister on Oman’",
+    "publishedAt": "2026-12-24T01:49:48.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.517Z",
+    "suggestedCategory": "Business",
+    "firstSeenAt": "2026-12-24T09:46:54.517Z"
+  },
+  {
     "id": "0b803b59f074",
     "sourceName": "Dawn News",
     "sourceUrl": "https://www.dawn.com/news/2053268/govt-raises-petrol-diesel-prices-by-re1-per-litre",
     "headline": "Govt raises petrol, diesel prices by Re1 per litre",
     "description": "&lt;div class=\"raw-html-embed-wrapper\" style=\"width: 100%;\"&gt; &lt;script type=\"text/plain\" class=\"raw-html-source\"&gt; &lt;div class=\"fpw-root\"&gt; &lt;div class=\"fpw-header\"&gt; &lt;div class=\"fpw-title\"&gt;Pakistan fuel prices, 2026&lt;/div&gt; &lt;div class=\"fpw-sub\"&gt;Official ex-depot prices (PKR/litre) — OGRA &amp;amp; Ministry of Energy notifications&lt;/div&gt; &lt;/div&gt; &lt;div class=\"fpw-legend\" aria-hidden=\"true\"&gt; &lt;span class=\"fpw-li\"&gt;&lt;span class=\"fpw-dot fpw-dot--navy\"&gt;&lt;/span&gt;Petrol (MS-92)&lt;/span&gt; &lt;span class=\"fpw-li\"&gt;&lt;span class=\"fpw-dot f",
     "publishedAt": "2026-12-23T17:00:31.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.908Z",
+    "retrievedAt": "2026-12-24T09:46:54.518Z",
     "suggestedCategory": "Business",
     "firstSeenAt": "2026-12-23T17:42:35.908Z"
+  },
+  {
+    "id": "4b97ab961188",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053408/un-assembly-appoints-catherine-pollard-as-caretaker-secretary-general",
+    "headline": "UN Assembly appoints Catherine Pollard as caretaker secretary general",
+    "description": "&lt;p&gt;WASHINGTON: The UN General Assembly adopted by acclamation a resolution appointing Catherine Pol­lard of Guyana as caretaker Secretary General of the United Nations for a two-month term beginning on Jan 1, 2027, and ending on Feb 28, while the process to select a successor to Antonio Guterres continues.&lt;/p&gt; &lt;p&gt;The appointment follows recommendation by the 15-member Security Council on Monday asking the 193-member General Assembly to appoint Ms Pollard for the interim period.&lt;/p&gt; &lt;p&gt;The resolution stipulates that Ms Pollard will lead the United Nations during th",
+    "publishedAt": "2026-12-24T03:54:41.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.519Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.519Z"
+  },
+  {
+    "id": "b361ee4ee24a",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi",
+    "headline": "12,000 cameras to be installed in five phases under Safe City project in Karachi",
+    "description": "&lt;p&gt;KARACHI: The Sindh government is set to install as many as 12,000 surveillance cameras at 2,400 locations across Karachi in five phases under the Karachi Safe City Project, of which 1,300 have already been installed and are functioning, officials briefed Chief Minister Murad Ali Shah on Wednesday.&lt;/p&gt; &lt;p&gt;At a meeting of the Sindh Safe Cities Authority (SSCA) held here at CM House, Mr Shah approved the award of a Rs8.87 billion contract to the National Radio and Telecommunication Corporation (NRTC) for the establishment of Phase-II of the Karachi Safe City Project.&lt;/p&gt",
+    "publishedAt": "2026-12-24T04:19:44.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.519Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.519Z"
+  },
+  {
+    "id": "9dabcff51276",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053269/barrister-jinnah-for-the-defence-the-case-against-faceless-courts",
+    "headline": "Barrister Jinnah, for the defence: The case against faceless courts",
+    "description": "&lt;p&gt;Pakistan Studies teaches a Jinnah of slogans and dates—from Unity, Faith and Discipline to the Lahore Resolution. The religious right points to the many speeches in which he extolled the virtues of Islamic ideals. Liberals answer with a single speech, his address to the Constituent Assembly on &lt;a rel=\"noopener noreferrer\" target=\"_blank\" class=\"link--external\" href=\"https://na.gov.pk/en/content.php?id=74\"&gt;&lt;u&gt;11 August 1947&lt;/u&gt;&lt;/a&gt;, with its promise that “you are free to go to your temples”. Official Pakistan &lt;a href=\"https://www.dawn.com/news/1332701\"&gt;&lt",
+    "publishedAt": "2026-12-24T08:14:50.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.520Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.520Z"
+  },
+  {
+    "id": "e6da00c79a4f",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053397/quetta-police-arrest-7086-suspects-this-year",
+    "headline": "Quetta police arrest 7,086 suspects this year",
+    "description": "&lt;p&gt;QUETTA: Quetta police registered 6,036 criminal cases and arrested 7,086 suspects this year as part of a major crackdown on criminals, drug traffickers, proclaimed offenders and illegal weapons, Quetta police chief Imran Shaukat said on Wednesday.&lt;/p&gt; &lt;p&gt;Addressing a press conference, DIG Shaukat said police traced 113 of 150 murder cases, solved eight of 10 robbery-cum-murder cases and arrested 245 proclaimed offenders and 608 absconders. They also conducted 75 encounters, in which 131 suspects were arrested and 29 killed. He said anti-narcotics operations resulted in 520",
+    "publishedAt": "2026-12-24T01:49:02.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.521Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.521Z"
+  },
+  {
+    "id": "c7fef00e5e55",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2052772/want-to-visit-pakistan-as-a-foreign-national-heres-your-guide-to-getting-an-e-visa",
+    "headline": "Want to visit Pakistan as a foreign national? Here’s your guide to getting an e-visa",
+    "description": "&lt;p&gt;Planning a trip to Pakistan and wondering how to obtain a visa? Foreign nationals visiting the country can apply online through the government’s Pakistan Online Visa System.&lt;/p&gt; &lt;p&gt;The official portal allows eligible travellers to complete the visa application process without having to visit a Pakistani embassy or consulate.&lt;/p&gt; &lt;p&gt;The website provides information on various visa categories, eligibility criteria, required documents, processing times and applicable fees. It also features a fee calculator and a verification section where applicants can check the ",
+    "publishedAt": "2026-12-24T05:48:04.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.522Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.522Z"
+  },
+  {
+    "id": "642a3ac46446",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053309/landslide-kills-two-near-skardu-as-snowfall-disrupts-traffic-to-china",
+    "headline": "Landslide kills two near Skardu as snowfall disrupts traffic to China",
+    "description": "&lt;p&gt;GILGIT: Two people were killed when a landslide hit a truck on Baltistan road near Skardu as intermittent snowfall on the fourth consecutive day on Wednesday brought life in the region to a standstill in upper areas of Gilgit-Baltistan.&lt;/p&gt; &lt;p&gt;The traffic between Pakistan and China also remained suspended as Khunjerab and Gojal sections of Karakoram Highway (KKH) received heavy snow.&lt;/p&gt; &lt;p&gt;The upper areas of Astore include Minimarg, Chilum, Kamri, Rattu, Mirmalik and other areas remained disconnected from the rest of Gilgit-Baltistan. In various areas, residen",
+    "publishedAt": "2026-12-24T02:24:26.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.522Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.522Z"
+  },
+  {
+    "id": "7a474439195d",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053324/russian-polish-climbers-begin-winter-ascents-of-broad-peak",
+    "headline": "Russian, Polish climbers begin winter ascents of Broad Peak",
+    "description": "&lt;p&gt;GILGIT: Russian mountaineer Denis Urubko and his climbing partner Vitaly Shkel started their attempt to summit Broad Peak (8,051m) in winter on Wednesday; besides, a Polish climber also started his attempt to scale Broad Peak, and another Polish expedition plans to summit Rakaposhi (7,788m), the 27th-highest peak in the world.&lt;/p&gt; &lt;p&gt;During the last two winter seasons, &lt;a href=\"https://www.dawn.com/news/1733182\"&gt;no expedition teams arrived&lt;/a&gt; in Pakistan to scale some of the world’s highest peaks, including K2 (8,611m), Nanga Parbat (8,126m), Broad Peak, Gashe",
+    "publishedAt": "2026-12-24T03:58:27.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.522Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.522Z"
+  },
+  {
+    "id": "098e7f39c411",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053326/islamabad-police-quaid-i-azam-university-teams-out-to-clear-hostels-of-illegal-occupants",
+    "headline": "Islamabad police, Quaid-i-Azam University teams out to clear hostels of ‘illegal occupants’",
+    "description": "&lt;p&gt;ISLAMABAD: A joint operation to vacate illegal occupants from the hostels of Quaid-i-Azam University (QAU) was conducted by the police and the management of the educational institution.&lt;/p&gt; &lt;p&gt;Police stated that the operation was carried out at the request of the university’s management to search for and remove illegal occupants, as well as to restore law and order, which had deteriorated following last week’s incident.&lt;/p&gt; &lt;figure class='media w-full sm:w-1/2 media--left media--embed media--uneven' data-original-src='https://www.dawn.com/news/2052204'&gt; &lt;div",
+    "publishedAt": "2026-12-24T03:47:53.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.522Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:54.522Z"
   },
   {
     "id": "1c5af9f6e289",
@@ -16,10 +273,21 @@
     "sourceUrl": "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide",
     "headline": "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
     "description": "&lt;p&gt;Fugitive Bangladeshi ex-prime minister Sheikh Hasina will return home from exile on Saturday by crossing the border from India by land, her political aide told &lt;em&gt;AFP&lt;/em&gt;.&lt;/p&gt; &lt;p&gt;Despite facing a &lt;a href=\"https://www.dawn.com/news/1955627\"&gt;death sentence&lt;/a&gt;, Hasina has “expressed her &lt;a href=\"https://www.dawn.com/news/2045064\"&gt;determination&lt;/a&gt; and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said on Wednesday.&lt;/p&gt; &lt;p&gt;“This time, we are prepared, and we believe th",
-    "publishedAt": "2026-12-23T17:16:39.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.910Z",
+    "publishedAt": "2026-12-23T18:31:02.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.523Z",
     "suggestedCategory": "World",
     "firstSeenAt": "2026-12-23T17:42:35.910Z"
+  },
+  {
+    "id": "492feb367fe8",
+    "sourceName": "Dawn News",
+    "sourceUrl": "https://www.dawn.com/news/2053250/kabuls-intransigence-and-the-future-of-pakistan-afghan-relations",
+    "headline": "Kabul’s intransigence and the future of Pakistan-Afghan relations",
+    "description": "&lt;p&gt;As Islamabad sought regional support to counter cross-border terrorism emanating from Afghanistan in the wake of the &lt;a href=\"https://www.dawn.com/news/2049174\"&gt;attack on Reko Diq&lt;/a&gt;, it urged Iran, China and Russia to strengthen regional coordination on the issue at a &lt;a href=\"https://www.dawn.com/news/2051566\"&gt;meeting&lt;/a&gt; of the Quadrilateral Contact Group in Tehran on December 14.&lt;/p&gt; &lt;p&gt;While the normalisation of relations with Afghanistan and the resumption of trade and connectivity would be desirable, progress on these fronts hinges on an imp",
+    "publishedAt": "2026-12-24T04:30:02.000Z",
+    "retrievedAt": "2026-12-24T09:46:54.524Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:54.524Z"
   },
   {
     "id": "be0ed0f4bd6d",
@@ -28,7 +296,7 @@
     "headline": "PM Shehbaz calls for seamless synergy among 'all elements of national power' to combat terrorism",
     "description": "&lt;p&gt;During a visit to the National Defence University (NDU) on Wednesday, Prime Minister Shehbaz Sharif stressed that combating terrorism requires seamless synergy among all elements of national power.&lt;/p&gt; &lt;p&gt;According to a statement issued by the Prime Minister’s Office (PMO), the premier visited the NDU accompanied by Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir, Defence Minister Khawaja Asif, Khyber Pakhtunkhwa Governor Faisal Karim Kundi and Balochistan Chief Minister Mir Sarfraz Bugti.&lt;/p&gt; &lt;p&gt;Chief of Naval Staff Admiral Naveed ",
     "publishedAt": "2026-12-23T16:04:12.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.911Z",
+    "retrievedAt": "2026-12-24T09:46:54.524Z",
     "suggestedCategory": "Pakistan",
     "safety": {
       "level": "review",
@@ -46,399 +314,13 @@
     "firstSeenAt": "2026-12-23T17:42:35.911Z"
   },
   {
-    "id": "2c15ab42caae",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053242/na-voices-concern-as-jui-f-secretary-general-haideri-held-under-mpo-in-islamabad",
-    "headline": "NA voices concern as JUI-F secretary general Haideri held under MPO in Islamabad",
-    "description": "&lt;p&gt;ISLAMABAD: The National Assembly on Wednesday echoed with concerns regarding the detention of Jamiat Ulema-i-Islam (JUI-F) Secretary General Abdul Ghafoor Haideri, compelling Speaker Ayaz Sadiq to summon the Islamabad police chief to ascertain the MNA’s whereabouts.&lt;/p&gt; &lt;p&gt;The speaker summoned Islamabad Inspector General (IG) Mohammad Sohail Chaudhry after JUI-F MNA Aliya Kamran raised the issue of Haideri being held and asked about his whereabouts.&lt;/p&gt; &lt;p&gt;After meeting Sadiq at Parliament House, IG Chaudhry issued a statement, which private TV channels also ca",
-    "publishedAt": "2026-12-23T15:40:33.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.912Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-23T17:42:35.912Z"
-  },
-  {
-    "id": "fe4864a3b9a3",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053278/haris-rauf-clarifies-psl-salary-remarks-says-comments-taken-out-of-context",
-    "headline": "Haris Rauf clarifies PSL salary remarks, says comments taken out of context",
-    "description": "&lt;p&gt;Pakistan fast bowler Haris Rauf has clarified his remarks about player salaries in the Pakistan Super League (PSL), saying his comments during an Australian media interview were taken out of context and twisted.&lt;/p&gt; &lt;p&gt;Haris, who is currently representing Adelaide Strikers in the Big Bash League (BBL), was asked about the growing number of high-profile overseas signings in the PSL, where franchises have started offering lucrative multi-year deals under the new direct-signing rules.&lt;/p&gt; &lt;p&gt;One such deal reportedly involves Australia’s Mitchell Marsh, who has sig",
-    "publishedAt": "2026-12-23T16:15:14.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.912Z",
-    "suggestedCategory": "Sports",
-    "firstSeenAt": "2026-12-23T17:42:35.912Z"
-  },
-  {
-    "id": "80f9c1614ab2",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
-    "headline": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
-    "description": "&lt;p&gt;Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province.&lt;/p&gt; &lt;p&gt;“In continuation of operation &lt;em&gt;Ghazab-lil Haq&lt;/em&gt; and Pakistan’s resolve to eliminate &lt;em&gt;khwarij&lt;/em&gt;, their networks and supporters, well-planned and calibrated strikes against Rehman Markaz, the hideouts and safe havens of terrorists of &lt;em&gt;Fitna al Khwarij&lt;/em&gt;, have been conducted, killing over a dozen &lt;em&gt;khwarij&lt;/em&gt;,” he said.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://ww",
-    "publishedAt": "2026-12-23T10:40:25.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.914Z",
-    "suggestedCategory": "World",
-    "firstSeenAt": "2026-12-23T09:30:10.757Z"
-  },
-  {
-    "id": "111411f33ca4",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053222/in-meeting-with-sri-lanka-minister-pm-calls-for-intensified-cooperation-in-countering-terrorism-narcotics",
-    "headline": "In meeting with Sri Lanka minister, PM calls for intensified cooperation in countering terrorism, narcotics",
-    "description": "&lt;p&gt;Prime Minister Shehbaz Sharif called for intensified cooperation in counter-terrorism and anti-narcotics efforts in a meeting with a Sri Lankan minister on Wednesday.&lt;/p&gt; &lt;p&gt;Sri Lanka’s Minister of Public Security and Parliamentary Affairs Ananda Wijepala called on the premier in Islamabad, according to a statement issued by the Prime Minister’s Office (PMO).&lt;/p&gt; &lt;p&gt;Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir, Interior Minister Mohsin Naqvi and Minister of State for Interior Tallal Chaudhry were also present at the meeting.&lt;/",
-    "publishedAt": "2026-12-23T16:29:18.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.915Z",
-    "suggestedCategory": "Pakistan",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "political-legal",
-          "label": "Politicians' legal matters / political crisis",
-          "level": "review",
-          "matched": [
-            "shehbaz sharif"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T17:42:35.915Z"
-  },
-  {
-    "id": "7a4cc88c5dc7",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053264/polio-case-from-bajaur-takes-countrywide-tally-for-2026-to-13",
-    "headline": "Polio case from Bajaur takes countrywide tally for 2026 to 13",
-    "description": "&lt;p&gt;ISLAMABAD: Khyber Pakhtunkhwa’s Bajaur district reported its first paralytic polio case of 2026, bringing the countrywide tally for this year to 13.&lt;/p&gt; &lt;p&gt;A Pakistan Polio Eradication Programme official said that the affected child was an 18-month-old girl from Bajaur’s Tali Union Council.&lt;/p&gt; &lt;p&gt;According to the Regional Reference Laboratory for Polio Eradication at the National Institutes of Health (NIH), the virus detected from samples collected from the child was genetically linked to the virus detected earlier this year in &lt;a href=\"https://www.dawn.com",
-    "publishedAt": "2026-12-23T14:55:47.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.915Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-23T17:42:35.915Z"
-  },
-  {
-    "id": "a7556b8c9045",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053275/suspected-quadcopter-attack-kills-two-children-in-kps-hassan-khel-subdivision",
-    "headline": "Suspected quadcopter attack kills two children in KP’s Hassan Khel subdivision",
-    "description": "&lt;p&gt;PESHAWAR: Two children were killed and four others sustained injuries in a suspected quadcopter attack in the Hassan Khel subdivision, about 54 kilometres south of the provincial capital, on Wednesday, police officials said.&lt;/p&gt; &lt;p&gt;Officials said the attack took place near Qaumi Masjid and Tapu School. They added that two three-year-old children were killed, while two women, a 12-year-old girl and a two-year-old boy were injured.&lt;/p&gt; &lt;p&gt;Rescue 1122 ambulances rushed to the area and shifted the injured to hospital, officials said.&lt;/p&gt; &lt;p&gt;The Hassan K",
-    "publishedAt": "2026-12-23T16:14:03.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.916Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-23T17:42:35.916Z"
-  },
-  {
-    "id": "6b637b788063",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053262/lahores-winter-smog-has-worsened-by-around-45pc-every-decade-since-2003-says-wwf-pakistan-report",
-    "headline": "Lahore’s winter smog has worsened by around 45pc every decade since 2003, says WWF-Pakistan report",
-    "description": "&lt;p&gt;LAHORE: Lahore’s &lt;a href=\"https://www.dawn.com/news/2040684\"&gt;winter smog&lt;/a&gt; has worsened by approximately 45 per cent every decade since 2003, with December 2026 recording the sharpest deterioration despite having the fewest crop fires, according to a report released by the World Wide Fund for Nature-Pakistan (WWF-Pakistan) on Wednesday.&lt;/p&gt; &lt;p&gt;The report, titled “Lahore’s Smog Season: What the Data Shows”, found that the city’s worsening air pollution could not be attributed to crop-residue burning alone. Instead, it pointed to emissions from vehicles, indust",
-    "publishedAt": "2026-12-23T14:02:33.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.916Z",
-    "suggestedCategory": "World",
-    "firstSeenAt": "2026-12-23T17:42:35.916Z"
-  },
-  {
-    "id": "598d390255c3",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
-    "headline": "Turkiye, Saudi Arabia seek joint production of fighter jets and drones",
-    "description": "&lt;p&gt;Turkiye and Saudi Arabia are working towards jointly making warplanes and other military equipment, the government’s defence industry agency said after a visit by a Saudi minister to the manufacturer of the Kaan fighter jet.&lt;/p&gt; &lt;p&gt;“We are focusing on collaborative areas that will strengthen the industrial and technological capabilities of our respective nations,” Haluk Gorgun, head of the Presidency of the Defence Industries (SSB), said in a statement released late on Tuesday.&lt;/p&gt; &lt;p&gt;His comments came after Saudi Minister of State Bandar bin Ibrahim Al-Khoraye",
-    "publishedAt": "2026-12-23T13:27:48.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.916Z",
-    "suggestedCategory": "World",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "military-establishment",
-          "label": "Military / security establishment",
-          "level": "review",
-          "matched": [
-            "military"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T17:42:35.916Z"
-  },
-  {
-    "id": "69974e36b3e4",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
-    "headline": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR",
-    "description": "&lt;p&gt;Security forces have killed 20 terrorists in the Harnai and Kech districts of Balochistan in multiple intelligence-based operations (IBOs) since Dec 19, Inter-Services Public Relations (ISPR) said on Wednesday.&lt;/p&gt; &lt;p&gt;The number included 15 ex-&lt;em&gt;Fitna al Khawarij&lt;/em&gt;, a statement issued by ISPR said.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://www.dawn.com/news/1849349/govt-proscribes-gul-bahadur-group-majeed-brigade#:~:text=TTP%20labelled%20as%20fitna\"&gt;&lt;em&gt;&lt;u&gt;Fitna al Khawarij&lt;/u&gt;&lt;/em&gt;&lt;/a&gt; is a term the state uses for terrorists ",
-    "publishedAt": "2026-12-23T12:14:20.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.917Z",
-    "suggestedCategory": "Pakistan",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "military-establishment",
-          "label": "Military / security establishment",
-          "level": "review",
-          "matched": [
-            "ispr"
-          ]
-        },
-        {
-          "id": "security-incidents",
-          "label": "Militancy / terrorism / insurgency",
-          "level": "review",
-          "matched": [
-            "ttp"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T09:30:10.758Z"
-  },
-  {
-    "id": "bf78a98b38af",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053225/pti-tells-ihc-it-does-not-operate-imrans-x-account",
-    "headline": "PTI tells IHC it does not operate Imran's X account",
-    "description": "&lt;p&gt;ISLAMABAD: PTI on Wednesday distanced itself, before the Islamabad High Court, from the X account of party founder Imran Khan, maintaining that the party did not operate or manage it.&lt;/p&gt; &lt;p&gt;The &lt;a href=\"https://www.dawn.com/news/1951202\"&gt;&lt;u&gt;petition&lt;/u&gt;&lt;/a&gt;, filed in the IHC last year, seeks action against allegedly inflammatory posts made from the official X account of the PTI founder during his imprisonment.&lt;/p&gt; &lt;p&gt;“This is not our account; we neither handle nor operate it. It is the personal account of the PTI founder and does not be",
-    "publishedAt": "2026-12-23T07:47:27.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.917Z",
-    "suggestedCategory": "Pakistan",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "judiciary",
-          "label": "Judiciary / courts in sensitive matters",
-          "level": "review",
-          "matched": [
-            "high court"
-          ]
-        },
-        {
-          "id": "political-legal",
-          "label": "Politicians' legal matters / political crisis",
-          "level": "review",
-          "matched": [
-            "imran khan"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T09:30:10.759Z"
-  },
-  {
-    "id": "c59683b53c70",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053256/karachi-court-sentences-armaghans-father-to-3-years-in-drugs-possession-case",
-    "headline": "Karachi court sentences Armaghan's father to 3 years in drugs possession case",
-    "description": "&lt;p&gt;KARACHI: A Karachi court on Wednesday sentenced Kamran Asghar Qureshi, the father of the main accused in the Mustafa Amir murder case, to three years in prison after finding him guilty in a drugs possession case, prosecutor Nasrullah Majeed told &lt;em&gt;Dawn&lt;/em&gt;.&lt;/p&gt; &lt;p&gt;Qureshi was &lt;a href=\"https://www.dawn.com/news/1899260\"&gt;arrested&lt;/a&gt; by the Anti-Violent Crime Cell (AVCC) in March 2025 during a raid at a house in Karachi’s Defence Housing Authority (DHA). The raid was conducted following a tip-off, and the AVCC said it had found 200 grams of ice or ",
-    "publishedAt": "2026-12-23T13:23:47.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.917Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-23T17:42:35.917Z"
-  },
-  {
-    "id": "e2ac34ed7566",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053248/turbat-airport-undergoes-rs944m-upgrade-becomes-capable-of-accommodating-a320-aircraft",
-    "headline": "Turbat airport undergoes Rs944m upgrade, becomes capable of accommodating A320 aircraft",
-    "description": "&lt;p&gt;The Pakistan Airports Authority (PAA) announced on Wednesday that it had completed an Rs944 million improvement and rehabilitation project at Turbat International Airport, enabling it to accommodate A320 aircraft.&lt;/p&gt; &lt;p&gt;In a statement, the PAA said the project had significantly enhanced the airport’s operational capacity and passenger facilities.&lt;/p&gt; &lt;p&gt;“The upgrade represents an important development for Turbat, the second-largest city of Balochistan, and a strategic hub of southern Balochistan,” PAA said.&lt;/p&gt; &lt;p&gt;The project also “substantially en",
-    "publishedAt": "2026-12-23T11:46:53.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.917Z",
-    "suggestedCategory": "Business",
-    "firstSeenAt": "2026-12-23T17:42:35.917Z"
-  },
-  {
-    "id": "1dad516292bb",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053244/ihc-reserves-verdict-on-plea-challenging-sealing-of-fazls-islamabad-residence",
-    "headline": "IHC reserves verdict on plea challenging sealing of Fazl's Islamabad residence",
-    "description": "&lt;p&gt;ISLAMABAD: The Islamabad High Court (IHC) on Wednesday reserved its verdict on a &lt;a href=\"https://www.dawn.com/news/2048133\"&gt;petition challenging the sealing&lt;/a&gt; of Jamiat Ulema-i-Islam (JUI-F) chief Maulana Fazalur Rehman’s residence in Islamabad and the cancellation of the property’s transfer.&lt;/p&gt; &lt;p&gt;On Nov 28, the Capital Development Authority (CDA) &lt;a href=\"https://www.dawn.com/news/2047652\"&gt;sealed&lt;/a&gt; Fazl’s Islamabad residence after the identity card of the property’s legal owner was cancelled. Subsequently, Fazl’s sons &lt;a href=\"https://www",
-    "publishedAt": "2026-12-23T10:14:38.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.918Z",
-    "suggestedCategory": "Pakistan",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "judiciary",
-          "label": "Judiciary / courts in sensitive matters",
-          "level": "review",
-          "matched": [
-            "high court"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T17:42:35.918Z"
-  },
-  {
-    "id": "1af17a669ccd",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053224/eurasian-economic-union-to-begin-talks-with-pakistan-on-finalising-free-trade-agreement",
-    "headline": "Eurasian Economic Union to begin talks with Pakistan on finalising free trade agreement",
-    "description": "&lt;p&gt;The Eurasian Economic Union (EAEU) has decided to begin negotiations with Pakistan on the conclusion of a free trade agreement, according to Russia’s state-run news agency &lt;a rel=\"noopener noreferrer\" target=\"_blank\" class=\"link--external\" href=\"https://tass.com/economy/2239567\"&gt;&lt;em&gt;TASS&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;In a report published on Tuesday, &lt;em&gt;TASS&lt;/em&gt; cited a press announcement by the Eurasian Economic Commission (EEC), the EAEU’s executive body, as saying the council, during its meeting in St Petersburg, decided to begin negotiations wi",
-    "publishedAt": "2026-12-23T07:18:25.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.918Z",
-    "suggestedCategory": "Business",
-    "firstSeenAt": "2026-12-23T09:30:10.759Z"
-  },
-  {
-    "id": "9f03cc3d8778",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053229/astronaut-zeeshan-ali-says-shenzhou-24-space-mission-starting-point-of-new-chapter-in-pak-china-cooperation",
-    "headline": "Astronaut Zeeshan Ali says Shenzhou-24 space mission ‘starting point of new chapter’ in Pak-China cooperation",
-    "description": "&lt;p&gt;Pakistan’s &lt;a href=\"https://www.dawn.com/news/2046714\"&gt;&lt;u&gt;Zeeshan Ali&lt;/u&gt;&lt;/a&gt;, who &lt;a href=\"https://www.dawn.com/news/2046753\"&gt;became&lt;/a&gt; the first foreigner to board China’s Tiangong space station, said on Wednesday the mission was a “starting point of a new chapter” in cooperation between the two countries.&lt;/p&gt; &lt;p&gt;On Nov 25, the Shenzhou-24 space flight’s three-man crew entered Tiangong roughly six hours after they took off from the Jiuquan Satellite Launch Centre in northwest China using a Long March-2F rocket.&lt;/p&gt; &lt;p&gt;The ",
-    "publishedAt": "2026-12-23T10:27:30.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.918Z",
-    "suggestedCategory": "World",
-    "firstSeenAt": "2026-12-23T09:30:10.760Z"
-  },
-  {
-    "id": "3abd3a10505f",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053235/our-boss-is-chatgpt-employee-exasperation-at-management-by-ai",
-    "headline": "'Our boss is ChatGPT': employee exasperation at management by AI",
-    "description": "&lt;p&gt;From writing simple emails to the creation of an AI-powered avatar, managers are increasingly using artificial intelligence to interact with their teams, at the risk of arousing mistrust and exasperation.&lt;/p&gt; &lt;p&gt;“I realised that I was repeating the same things a lot and that my messages weren’t getting through,” a former social media manager for a Swiss media outlet, who requested anonymity, told &lt;em&gt;AFP&lt;/em&gt;.&lt;/p&gt; &lt;p&gt;So the manager in her thirties began experimenting with generative AI to give feedback to her team — and said she was “blown away” by ",
-    "publishedAt": "2026-12-23T08:18:20.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.919Z",
-    "suggestedCategory": "World",
-    "firstSeenAt": "2026-12-23T17:42:35.919Z"
-  },
-  {
-    "id": "7bb253c05596",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27",
-    "headline": "Rain, snowfall predicted in country's upper parts from Dec 25 to 27",
-    "description": "&lt;p&gt;The Pakistan Meteorological Department (PMD) has predicted rain and snowfall in upper parts of the country from Dec 25 (Friday) to Dec 27 (Sunday).&lt;/p&gt; &lt;p&gt;In a press release, the department said that a “strong western disturbance” was likely to enter the upper parts of the country in the evening on Dec 24.&lt;/p&gt; &lt;p&gt;It predicted widespread rain, wind and scattered heavy snowfall in Azad Jammu and Kashmir’s Neelum valley, Muzaffarabad, Rawalakot, Kotli, Hattian, Bagh, Haveli, Sudhanoti, Bhimber and Mirpur, along with Gilgit-Baltistan’s Diamer, Astore, Ghizer, Skard",
-    "publishedAt": "2026-12-23T11:14:04.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.919Z",
-    "suggestedCategory": "Pakistan",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "india-pak-conflict",
-          "label": "India-Pakistan conflict / defence escalation",
-          "level": "review",
-          "matched": [
-            "kashmir"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T09:30:10.761Z"
-  },
-  {
-    "id": "ac6f17d860be",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
-    "headline": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
-    "description": "&lt;p&gt;US President Donald Trump said on Tuesday he would back Israeli military action against Hamas in Gaza if the Palestinian group refused to disarm and that he expected Israel to return territory to Syria, after his first face-to-face meeting with Israel’s new prime minister, Gadi Eisenkot.&lt;/p&gt; &lt;p&gt;The meeting at Trump’s Mar-a-Lago estate in Florida opened a new chapter in relations between the allies, giving Washington a chance to advance its priorities in Gaza, Syria and Iran with an Israeli leader potentially more willing to cooperate than his predecessor, Benjamin Netanyah",
-    "publishedAt": "2026-12-23T05:33:43.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.920Z",
-    "suggestedCategory": "World",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "military-establishment",
-          "label": "Military / security establishment",
-          "level": "review",
-          "matched": [
-            "military"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T09:30:10.762Z"
-  },
-  {
-    "id": "2af9ec6834c8",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf",
-    "headline": "Governance reform offers biggest GDP gains: IMF",
-    "description": "&lt;p&gt;• Per capita GDP growth averaged 1.6pc against about 5pc in Bangladesh, India, Vietnam &lt;br&gt;• Fund urges Pakistan to open up trade, ease business rules &lt;br&gt;• Combined reforms may lift investment by 7-11pc, real exports by 5-6pc&lt;/p&gt; &lt;p&gt;ISLAMABAD: With economic growth struggling at an average of 1.6 per cent over the past 25 years, the International Monetary Fund (IMF) has asked Pakistan to pursue three critical reforms in areas of governance, trade and easing the regulatory burden to move into higher growth club of peers with 3-5pc increase over the medium term a",
-    "publishedAt": "2026-12-23T02:33:34.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.922Z",
-    "suggestedCategory": "Business",
-    "firstSeenAt": "2026-12-23T09:30:10.761Z"
-  },
-  {
-    "id": "4052d6ceebf5",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
-    "headline": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
-    "description": "&lt;p&gt;• Textiles, clothing account for 95pc of projected losses &lt;br&gt;• FBR to start upgrading faceless customs system in January&lt;/p&gt; &lt;p&gt;KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh has warned that Pakistan could lose about $2.8 billion a year in exports to the European Union if its GSP+ status is replaced by the EU’s standard GSP arrangement.&lt;/p&gt; &lt;p&gt;Citing a new policy brief, ‘Why Pakistan Cannot Afford to Lose GSP+’, prepared by the FPCCI’s Policy Research Unit under its Policy Advisory Board, he said the",
-    "publishedAt": "2026-12-23T04:03:50.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.923Z",
-    "suggestedCategory": "Business",
-    "firstSeenAt": "2026-12-23T09:30:10.764Z"
-  },
-  {
-    "id": "995987143549",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053254/mom-im-hungry-war-displaces-families-in-yemens-taiz-as-blockade-worsens-suffering",
-    "headline": "‘Mom, I’m hungry’: War displaces families in Yemen’s Taiz as blockade worsens suffering",
-    "description": "&lt;p&gt;Caught between the &lt;a href=\"https://www.dawn.com/news/2047831\"&gt;fires of war&lt;/a&gt; and the hardships of a &lt;a href=\"https://www.dawn.com/news/2032961\"&gt;blockade&lt;/a&gt;, displaced families in Yemen’s southwestern city of Taiz have been forced to live in the open after fleeing their homes amid &lt;a href=\"https://www.dawn.com/news/2027458\"&gt;military confrontations&lt;/a&gt; between government forces and the Houthi group.&lt;/p&gt; &lt;p&gt;Their suffering did not end with their escape from the fighting.&lt;/p&gt; &lt;p&gt;They now face extremely difficult humanitarian ",
-    "publishedAt": "2026-12-23T15:10:12.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.923Z",
-    "suggestedCategory": "World",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "military-establishment",
-          "label": "Military / security establishment",
-          "level": "review",
-          "matched": [
-            "military"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T17:42:35.923Z"
-  },
-  {
-    "id": "5742b51aed38",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2052147/pakistans-shadow-social-safety-net",
-    "headline": "PAKISTAN’S SHADOW SOCIAL SAFETY NET",
-    "description": "&lt;figure class='media w-full sm:w-4/5 media--center media--uneven media--stretch' data-original-src='https://i.dawn.com/primary/2026/12/20065131ae8603e.webp'&gt; &lt;div class='media__item '&gt;&lt;picture&gt;&lt;img src='https://i.dawn.com/primary/2026/12/20065131ae8603e.webp' width='407' height='480' srcset='https://i.dawn.com/thumbnail/2026/12/20065131ae8603e.webp 300w, https://i.dawn.com/primary/2026/12/20065131ae8603e.webp 407w' sizes='(min-width: 1024px) 712px, (min-width: 640px) 80vw, 100vw' alt=' All diagrams courtesy the writer ' /&gt;&lt;/picture&gt;&lt;/div&gt; &lt;figcaption clas",
-    "publishedAt": "2026-12-23T11:51:43.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.924Z",
-    "suggestedCategory": "Business",
-    "firstSeenAt": "2026-12-23T17:42:35.924Z"
-  },
-  {
-    "id": "c8feb79f5e2f",
-    "sourceName": "Dawn News",
-    "sourceUrl": "https://www.dawn.com/news/2053165/islamabad-high-court-asks-fbr-to-monitor-production-lines-only",
-    "headline": "Islamabad High Court asks FBR to monitor production lines only",
-    "description": "&lt;p&gt;ISLAMABAD: The Islamabad High Court (IHC) on Tuesday issued a detailed judgement on appeals against the electronic and video analytics-based monitoring of industrial production, with a direction to the Federal Board of Revenue (FBR) to keep the monitoring confined to production lines only.&lt;/p&gt; &lt;p&gt;A division bench comprising Justice Khadim Hussain Soomro and Justice Umer Majid Malik had rejected the petitions last week, while upholding the constitutional and legal validity of Section 40-C of the Sales Tax Act, 1990.&lt;/p&gt; &lt;p&gt;Filed by hundreds of taxpayers across v",
-    "publishedAt": "2026-12-23T02:51:53.000Z",
-    "retrievedAt": "2026-12-23T17:42:35.926Z",
-    "suggestedCategory": "Business",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "judiciary",
-          "label": "Judiciary / courts in sensitive matters",
-          "level": "review",
-          "matched": [
-            "high court"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-23T09:30:10.764Z"
-  },
-  {
     "id": "a5325f39ed1d",
     "sourceName": "The News International",
     "sourceUrl": "https://www.thenews.com.pk/latest/1381918-notices-served-on-minister-sapm-for-violating-election-code-of-conduct",
     "headline": "Punjab by-polls: Notices served on minister, SAPM for 'violating' election code of conduct",
     "description": "This collage of pictures show Federal Minister of Power Sardar Awais Ahmad Khan Leghari and Special Assistant to the Prime Minister Huzaifa Rehman. —APP/NA website/FileShow-cause notices have been issued to Minister for Power Sardar Awais Ahmad Khan Leghari and Special Assistant to the Prime...",
     "publishedAt": "2025-11-21T01:33:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.717Z",
+    "retrievedAt": "2026-12-24T09:46:56.365Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-21/l_1381918_062710_updates.jpg",
     "imageAlt": "Punjab by-polls: Notices served on minister, SAPM for 'violating' election code of conduct",
@@ -452,7 +334,7 @@
     "headline": "27th Amendment empowers FCC to hear all constitutional cases: minister",
     "description": "Minister of State for Law and Justice Barrister Aqeel Malik addressing an event on December 21, 2024. — Facebook@BarristerAqeelMalikState Minister for Law Aqeel Malik said on Thursday that the 27th Amendment has vested authority to hear constitutional matters in the Federal Constitutional Court...",
     "publishedAt": "2025-11-20T19:59:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-21/l_1381786_010142_updates.jpg",
     "imageAlt": "27th Amendment empowers FCC to hear all constitutional cases: minister",
@@ -479,7 +361,7 @@
     "headline": "JF-17 attracts strong attention at Dubai Airshow as friendly country inks procurement MoU",
     "description": "Pakistan Air Force JF-17 Thunder fighter jet during World Defence Air Show 2024 held in Riyadh, Saudi Arabia, February 7, 2024. &mdash; PPI Pakistan's JF-17 Thunder garnered significant attention at the Dubai Airshow 2025, leading to the signing of a memorandum of understanding with a...",
     "publishedAt": "2025-11-20T17:25:16.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1381731_103041_updates.jpg",
     "imageAlt": "JF-17 attracts strong attention at Dubai Airshow as friendly country inks procurement MoU",
@@ -493,7 +375,7 @@
     "headline": "US lawmakers laud Punjab govt's initiative to modernise brick-kiln",
     "description": "Punjab Chief Minister Maryam Nawaz attends ceremony in this undated image. &mdash; Facebook/@MaryamNSharifISLAMABAD: The Congressional Pakistan Caucus has applauded Punjab&rsquo;s drive to modernise its brick-kiln sector, saying the reforms could serve as a pilot for eliminating bonded labour and...",
     "publishedAt": "2025-11-20T16:39:48.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1381705_094430_updates.jpg",
     "imageAlt": "US lawmakers laud Punjab govt's initiative to modernise brick-kiln",
@@ -507,7 +389,7 @@
     "headline": "Security forces gun down 30 terrorists in multiple IBOs in KP: ISPR",
     "description": "Frontier Constabulary and army personnel gather stand guard in Kurram, January 17, 2025. — AFPSecurity forces killed 30 Indian proxy Fitna al-Khawarij terrorists during multiple intelligence-based operations carried out by security forces in Khyber Pakhtunkhwa , the military's media wing said...",
     "publishedAt": "2025-11-20T16:38:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1381698_085702_updates.jpg",
     "imageAlt": "Security forces gun down 30 terrorists in multiple IBOs in KP: ISPR",
@@ -535,7 +417,7 @@
     "headline": "MQM-P calls for new province in Sindh",
     "description": "Muttahida Qaumi Movement-Pakistan Convener Khalid Maqbool Siddiqui addresses a press conference in Karachi, November 20, 2025. — Screengrab via YouTube/Geo NewsKARACHI: With discussions on the 28th Amendment gaining momentum, the Muttahida Qaumi Movement–Pakistan has once again pressed its...",
     "publishedAt": "2025-11-20T15:56:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1381701_085826_updates.jpg",
     "imageAlt": "MQM-P calls for new province in Sindh",
@@ -549,7 +431,7 @@
     "headline": "US report validates Pakistan military edge over India: PM",
     "description": "Prime Minister Shehbaz Sharif addresses ceremony in Azad Jammu and Kashmir on November 20, 2025. — X/@GovtofPakistanPrime Minister Shehbaz Sharif on Thursday said a recent US report endorsing Pakistan’s downing of Indian aircraft stands as formal validation of the country’s military...",
     "publishedAt": "2025-11-20T15:55:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1381699_085648_updates.jpg",
     "imageAlt": "US report validates Pakistan military edge over India: PM",
@@ -592,7 +474,7 @@
     "headline": "Banned TTP poses serious threat to Pakistan security: UNSC panel",
     "description": "Denmark’s Deputy Permanent Representative to United Nations and chair of UNSC's ISIL, Al-Qaeda Sanctions Committee Sandra Jensen Landi. — Screengrab via UN WebTV websiteThe chair of the United Nations Security Council's Daesh and Al-Qaeda Sanctions Committee has cautioned that the banned...",
     "publishedAt": "2025-11-20T10:24:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1359210_023849_updates.jpg",
     "imageAlt": "Banned TTP poses serious threat to Pakistan security: UNSC panel",
@@ -619,7 +501,7 @@
     "headline": "CM Afridi clarifies remarks on by-poll after ECP requests army deployment",
     "description": "Khyber Pakhtunkhwa Chief Minister Sohail Khan Afridi addresses a gathering at Havelian, Abbottabad on November 19, 2025. — Facbook@ImMuhammadSohailAfridiISLAMABAD: Khyber Pakhtunkhwa Chief Minister Sohail Afridi on Thursday issued a clarification concerning his remarks on the NA-18 by-poll,...",
     "publishedAt": "2025-11-20T10:01:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1359222_025433_updates.jpg",
     "imageAlt": "CM Afridi clarifies remarks on by-poll after ECP requests army deployment",
@@ -633,7 +515,7 @@
     "headline": "Dubai sees 3.2m Pakistani passengers in 2025 as airport sets new milestone",
     "description": "People sit at a coffee shop as they wait for their flight at the Dubai International Airport, in Dubai, United Arab Emirates, April 17, 2024. — ReutersDUBAI: Dubai International Airport handled 3.2 million passengers travelling from Pakistan in the first nine months of 2025, making the country...",
     "publishedAt": "2025-11-20T06:16:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1359184_105548_updates.jpg",
     "imageAlt": "Dubai sees 3.2m Pakistani passengers in 2025 as airport sets new milestone",
@@ -647,7 +529,7 @@
     "headline": "Security forces kill 23 Indian proxy terrorists in KP's Kurram",
     "description": "Security forces are seen taking position during an operation. — ISPR/FileRAWALPINDI: Amid country's ongoing fight against the menace of terrorism, security forces have neutralised 23 Indian proxy Fitna al-Khawarij terrorists in separate engagements in Khyber Pakhtunkhwa's Kurram district, the...",
     "publishedAt": "2025-11-20T05:08:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-20/l_1359185_100637_updates.jpg",
     "imageAlt": "Security forces kill 23 Indian proxy terrorists in KP's Kurram",
@@ -674,7 +556,7 @@
     "headline": "Pakistan to construct island to boost oil exploration: report",
     "description": "Pump jacks operate in front of a drilling rig in an oil field in Midland, Texas United States. — Reuters/FilePakistan's state-owned energy company, Pakistan Petroleum Limited , has announced plans for an artificial island to boost its oil exploration efforts.Islamabad has intensified its...",
     "publishedAt": "2025-11-19T18:26:12.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359101_113531_updates.jpg",
     "imageAlt": "Pakistan to construct island to boost oil exploration: report",
@@ -688,7 +570,7 @@
     "headline": "Russia ready to mediate Pakistan's issues with India, Afghanistan: envoy",
     "description": "Russia's ambassador to Pakistan has extended his country's offer to mediate Islamabad's conflicts with India and Afghanistan, amid strained relations with its neighbouring countries.Islamabad's relations with India have remained tense since the four-day war in May, while the Afghan Taliban regime...",
     "publishedAt": "2025-11-19T18:14:28.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.718Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359098_112008_updates.jpg",
     "imageAlt": "Russia ready to mediate Pakistan's issues with India, Afghanistan: envoy",
@@ -702,7 +584,7 @@
     "headline": "Security forces neutralise four terrorists in KP IBOs",
     "description": "Soldiers ride on a Pakistan Army vehicle in this undated image. — AFP/FileFour terrorists affiliated with Indian proxy, Fitna al-Khawarij, were killed in a series of operations across Khyber Pakhtunkhwa from November 17 to 18, the Inter-Services Public Relations said on Wednesday.An...",
     "publishedAt": "2025-11-19T17:12:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359092_101203_updates.jpg",
     "imageAlt": "Security forces neutralise four terrorists in KP IBOs",
@@ -729,7 +611,7 @@
     "headline": "Reclassification of 41 candidates on reserved seats goes beyond SC mandate: Justice Mandokhail",
     "description": "Supreme Court's Justice Jamal Khan Mandokhail addresses an event related to Labour Day in Islamabad on May 1, 2025. — Screengrab/YouTube/Geo NewsISLAMABAD: Justice Jamal Khan Mandokhail has released a detailed dissent in the reserved seats case, stating that the ruling on 41 candidates...",
     "publishedAt": "2025-11-19T16:38:12.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359090_094530_updates.jpg",
     "imageAlt": "Reclassification of 41 candidates on reserved seats goes beyond SC mandate: Justice Mandokhail",
@@ -756,7 +638,7 @@
     "headline": "Pakistan Navy confiscates drugs worth $130m in Arabian Sea",
     "description": "Pakistan Navy scores a massive drug bust worth $130 in Arabian Sea &mdash; Pakistan Navy Directorate General Public RelationsThe Pakistan Navy has scored a significant victory in countering drug trafficking, seizing methamphetamine worth $130 million during an operation in the Arabian...",
     "publishedAt": "2025-11-19T13:51:56.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359051_065814_updates.jpg",
     "imageAlt": "Pakistan Navy confiscates drugs worth $130m in Arabian Sea",
@@ -770,7 +652,7 @@
     "headline": "In meeting with EU Council president, Dar discuss economic ties, GSP+",
     "description": "Deputy Prime Minister and Foreign Minister Ishaq Dar meets European Union Council President Antonio Costa in Brussels, Belgium, November 19, 2025. — X/@ForeignOfficePK Pakistan and the European Union on Wednesday discussed the GSP+ scheme, trade expansion and broader economic cooperation during...",
     "publishedAt": "2025-11-19T12:55:25.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Business",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359033_104134_updates.jpg",
     "imageAlt": "In meeting with EU Council president, Dar discuss economic ties, GSP+",
@@ -784,7 +666,7 @@
     "headline": "Pakistan achieved 'military success over India' in May war: US report",
     "description": "A Pakistan Air Force J-10C fighter jet in this undated photo. &mdash; X/@DGPR_PAFPakistan achieved \"military success over India\" during the May conflict, according to a report submitted to the United States Congress, which also acknowledged that Islamabad downed Indian jets, including French-made...",
     "publishedAt": "2025-11-19T12:12:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359013_045754_updates.jpg",
     "imageAlt": "Pakistan achieved 'military success over India' in May war: US report",
@@ -811,7 +693,7 @@
     "headline": "PM Shehbaz approves five-year plan for flood preparedness",
     "description": "PM Shehbaz Sharif chairs a meeting regarding climate change induced losses and mitigation plan for the next year's monsoon, Islamabad, November 19, 2025. — PIDPrime Minister Shehbaz Sharif has endorsed a comprehensive five-year strategy — fix, expand and rebuild the country's flood management...",
     "publishedAt": "2025-11-19T11:27:23.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1359012_044031_updates.jpg",
     "imageAlt": "PM Shehbaz approves five-year plan for flood preparedness",
@@ -838,7 +720,7 @@
     "headline": "JITs to probe cases against TLP in Punjab",
     "description": "Trucks and containers block Ravi Bridge as supporters of Tehreek-e-Labbaik Pakistan supporters march in Lahore, October 10, 2025. — Reuters LAHORE: Amid ongoing crackdown against the proscribed Tehreek-e-Labbaik Pakistan , the Punjab government has formed 12 joint investigation teams to probe...",
     "publishedAt": "2025-11-19T10:44:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.366Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1358987_032703_updates.jpg",
     "imageAlt": "JITs to probe cases against TLP in Punjab",
@@ -852,7 +734,7 @@
     "headline": "DPM Dar pushes connectivity, financial tools at SCO summit",
     "description": "Deputy Prime Minister and Foreign Minister at the margins of the SCO Heads of Government meetings, with Russian Prime Minister Mikhail Mishustin and Chinese Premier Li Qiang. &mdash; X/@ForeignOfficePkDeputy Prime Minister and Foreign Minister Senator Ishaq Dar used the 24th Shanghai Cooperation...",
     "publishedAt": "2025-11-19T10:38:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1358973_025817_updates.jpg",
     "imageAlt": "DPM Dar pushes connectivity, financial tools at SCO summit",
@@ -866,7 +748,7 @@
     "headline": "Karachi hotel receives traffic fine for car stolen in 1997",
     "description": "Traffic police officials charge a challan for violating the traffic rules at Saddar area in Karachi. — PPIKarachi's newly introduced automated traffic enforcement system — the Traffic Regulation and Citation System — has stirred controversy after a five-star hotel was issued a Rs 10,000...",
     "publishedAt": "2025-11-19T05:13:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.719Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1358923_095746_updates.jpg",
     "imageAlt": "Karachi hotel receives traffic fine for car stolen in 1997",
@@ -880,7 +762,7 @@
     "headline": "CTD, police kill two suspected militants in Sarai Naurang operation",
     "description": "Police officers take position during a counter terrorism training session at the Elite Police Training Centre in Nowshera, Pakistan, February 10, 2023.— ReutersPESHAWAR: Two suspected militants were killed late Wednesday in a joint operation by the Counter Terrorism Department and local police...",
     "publishedAt": "2025-11-19T02:47:13.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1358918_062532_updates.jpg",
     "imageAlt": "CTD, police kill two suspected militants in Sarai Naurang operation",
@@ -894,7 +776,7 @@
     "headline": "Trump claims credit for averting Pak-India 'war that was almost ready to start again'",
     "description": "A collage of PM Shehbaz Sharif, US President Donald Trump and Indian PM Narendra Modi — X@PakPMO/Reuters/FileUS President Donald Trump on Wednesday claimed that he had actually stopped eight battles, including a war from “restarting” between nuclear-armed neighbours, Pakistan and...",
     "publishedAt": "2025-11-19T00:13:20.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1358877_091504_updates.jpg",
     "imageAlt": "Trump claims credit for averting Pak-India 'war that was almost ready to start again'",
@@ -929,7 +811,7 @@
     "headline": "Imran Khan's sisters released after brief detention in Rawalpindi",
     "description": "Imran Khan’s sisters along with PTI activists stage a sit-in near the near Central Jail Rawalpindi on November 19, 2025. — X/@javerias RAWALPINDI: Pakistan Tehreek-e-Insaf founder Imran Khan’s sisters — Aleema Khan, Noreen Khan Niazi and Uzma Khanum — were taken into custody after...",
     "publishedAt": "2025-11-18T22:12:47.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-19/l_1358865_032128_updates.jpg",
     "imageAlt": "Imran Khan's sisters released after brief detention in Rawalpindi",
@@ -956,7 +838,7 @@
     "headline": "Army eliminates 23 Indian-backed terrorists in KP IBOs",
     "description": "Pakistani soldiers stand guard in Bannu, Khyber-Pakhtunkhwa July 2, 2014. — ReutersSecurity forces killed at least 23 terrorists linked to Indian proxy Fitna al-Khawarij in two intelligence-based operations in Khyber Pakhtunkhwa, the Inter-Services Public Relations said on Tuesday.According to...",
     "publishedAt": "2025-11-18T17:02:28.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358824_100500_updates.jpg",
     "imageAlt": "Army eliminates 23 Indian-backed terrorists in KP IBOs",
@@ -970,7 +852,7 @@
     "headline": "Key constitutional bodies reconstituted under 27th Amendment",
     "description": "This collage shows Supreme Court judge Justice Jamal Khan Mandokhail and Federal Constitutional Court judge Justice Aamer Farooq. — SC and IHC websites/File ISLAMABAD: The Supreme Court on Tuesday announced the reconstitution of three key constitutional and statutory judicial bodies under the...",
     "publishedAt": "2025-11-18T13:56:31.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358791_065814_updates.jpg",
     "imageAlt": "Key constitutional bodies reconstituted under 27th Amendment",
@@ -1005,7 +887,7 @@
     "headline": "At SCO moot, Pakistan calls for stronger economic integration",
     "description": "Deputy Prime Minister and Foreign Minister Ishaq Dar speaks during 24th meeting of Shanghai Cooperation Organisation Council of Heads of Government in Moscow, Russia, November 18, 2025. — X/@ForeignOfficePKDeputy Prime Minister and Foreign Minister Ishaq Dar on Tuesday urged member states of the...",
     "publishedAt": "2025-11-18T12:25:31.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358767_053819_updates.jpg",
     "imageAlt": "At SCO moot, Pakistan calls for stronger economic integration",
@@ -1019,7 +901,7 @@
     "headline": "Opposition alliance holds protest rally against 27th Constitutional Amendment",
     "description": "TTAP leaders and other politicians protest against 27th Constitutional Amendment outside Supreme Court in Islamabad on November 18, 2025. &mdash; X@AsadQaiserPTIISLAMABAD: The Tehreek Tahaffuz-e-Ayeen-Pakistan on Tuesday held a protest rally against the 27th Constitutional Amendment, marching...",
     "publishedAt": "2025-11-18T10:33:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358724_031058_updates.jpg",
     "imageAlt": "Opposition alliance holds protest rally against 27th Constitutional Amendment",
@@ -1054,7 +936,7 @@
     "headline": "Body of 18-year-old bride found on rooftop in Karachi's DHA",
     "description": "A crime scene tape can be seen in this image. — Reuters/FileKARACHI: Police are investigating the death of an 18-year-old newly married woman, Zainab, whose body was found hanging on the roof of a residential building in Karachi in the night between November 17 and 18, and have registered a...",
     "publishedAt": "2025-11-18T09:30:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358706_014127_updates.jpg",
     "imageAlt": "Body of 18-year-old bride found on rooftop in Karachi's DHA",
@@ -1068,7 +950,7 @@
     "headline": "Raja Faisal Rathore sworn in as new AJK prime minister",
     "description": "Raja Faisal Rathore taking oath as new AJK PM on November 18, 2025. — ReporterPakistan Peoples Party’s Raja Faisal Rathore took oath as Azad Jammu and Kashmir’s new prime minister on Tuesday, a day after winning the assembly vote that unseated Anwarul Haq.Rathore was administered the oath...",
     "publishedAt": "2025-11-18T08:11:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358671_014544_updates.jpg",
     "imageAlt": "Raja Faisal Rathore sworn in as new AJK prime minister",
@@ -1095,7 +977,7 @@
     "headline": "ECP moves to prepare schedule for Islamabad local polls",
     "description": "Representational image of a woman casting her vote. — AFP/FileISLAMABAD: The Election Commission of Pakistan on Monday decided to hold long-delayed local government elections in Islamabad and ordered officials to draft the poll schedule.In a reserved decision on the long-standing matter, the...",
     "publishedAt": "2025-11-17T20:06:16.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.720Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-18/l_1358588_010952_updates.jpg",
     "imageAlt": "ECP moves to prepare schedule for Islamabad local polls",
@@ -1109,7 +991,7 @@
     "headline": "28th Amendment on the cards, says Rana Sanaullah",
     "description": "Prime Minister’s Advisor on Political Affairs Rana Sanaullah chairs meeting in Islamabad on October 8, 2024. — APPAdviser to Prime Minister on Political and Public Affairs Rana Sanaullah on Monday said the government is finalising the 28th Constitutional Amendment, noting that the draft would...",
     "publishedAt": "2025-11-17T18:06:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358570_110808_updates.jpg",
     "imageAlt": "28th Amendment on the cards, says Rana Sanaullah",
@@ -1136,7 +1018,7 @@
     "headline": "Railways' modernisation to play key role in boosting economy: PM",
     "description": "PM Shehbaz Sharif addresses inauguration ceremony of new Shalimar Express and the newly upgraded waiting rooms, CIP lounges at Karachi Cantt Railway Station. &mdash; X/@GovtofPakistanPrime Minister Shehbaz Sharif said on Monday that digitising and modernising Pakistan Railways, along with...",
     "publishedAt": "2025-11-17T16:54:01.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358560_095457_updates.jpg",
     "imageAlt": "Railways' modernisation to play key role in boosting economy: PM",
@@ -1163,7 +1045,7 @@
     "headline": "Govt extends Hajj 2026 dues deadline by three days",
     "description": "Muslim pilgrims circle the Kaaba and pray at the Grand mosque in the holy city of Makkah.— ReutersMinistry of Religion Affairs and Interfaith Harmony on Monday announced a three-day extension in the deadline for submission of Hajj 2026 dues, describing it as a final opportunity for applicants...",
     "publishedAt": "2025-11-17T15:08:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358540_073551_updates.jpg",
     "imageAlt": "Govt extends Hajj 2026 dues deadline by three days",
@@ -1177,7 +1059,7 @@
     "headline": "Death toll climbs to 10 in Hyderabad firecracker factory blast",
     "description": "Rescue workers busy in search of the bodies and injured workers from the debris of a firecrackers factory, collapsed after a huge blast in Hyderabad on November 15, 2025. — OnlineThe death toll from the Hyderabad firecracker factory explosion climbed to 10 on Monday after another injured worker...",
     "publishedAt": "2025-11-17T14:33:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358537_072359_updates.jpg",
     "imageAlt": "Death toll climbs to 10 in Hyderabad firecracker factory blast",
@@ -1191,7 +1073,7 @@
     "headline": "PPP's Palwasha Khan declares FIA, NCCIA 'corrupt'",
     "description": "Pakistan Peoples Party Senator Palwasha Khan. — Senate of Pakistan Website/FileISLAMABAD: PPP Senator Palwasha Khan on Monday accused the Federal Investigation Agency and National Cyber Crime Investigation Agency of being \"corrupt\", calling for all land allotment inquiries to be shifted to...",
     "publishedAt": "2025-11-17T14:08:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358535_070528_updates.jpg",
     "imageAlt": "PPP's Palwasha Khan declares FIA, NCCIA 'corrupt'",
@@ -1205,7 +1087,7 @@
     "headline": "By-polls announced for Senate seat left vacant after Irfan Siddiqui's death",
     "description": "PML-N leader Irfan Siddiqui addressing an event at the Arts Council of Pakistan in Karachi on December 29, 2022. —Arts Council of Pakistan Karachi websiteThe Election Commission of Pakistan on Monday issued the schedule for the by-election to the Senate seat vacated after the passing of...",
     "publishedAt": "2025-11-17T13:36:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358514_062425_updates.jpg",
     "imageAlt": "By-polls announced for Senate seat left vacant after Irfan Siddiqui's death",
@@ -1219,7 +1101,7 @@
     "headline": "Pakistan dismisses Khalilzad's claim about Daesh-K presence in Punjab",
     "description": "Former US envoy for peace in Afghanistan Zalmay Khalilzad speaks during a debate at Tolo TV channel in Kabul, Afghanistan April 28, 2019. — ReutersThe Ministry of Information and Broadcasting on Monday rejected Zalmay Khalilzad's misleading remarks about the killing of a Daesh-Khorasan commander...",
     "publishedAt": "2025-11-17T13:25:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358520_055948_updates.jpg",
     "imageAlt": "Pakistan dismisses Khalilzad's claim about Daesh-K presence in Punjab",
@@ -1233,7 +1115,7 @@
     "headline": "Tarar vows action over fake video targeting journalist Benazir Shah",
     "description": "Federal Minister for Information &amp; Broadcasting Attaullah Tarar addresses a press conference in Islamabad on July 15, 2024. &mdash; Screengrab via Geo NewsFederal Information Minister Atta Tarar has taken notice of the spread of a &ldquo;fake&rdquo; video aimed at journalist Benazir Shah,...",
     "publishedAt": "2025-11-17T11:12:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358473_025750_updates.jpg",
     "imageAlt": "Tarar vows action over fake video targeting journalist Benazir Shah",
@@ -1247,7 +1129,7 @@
     "headline": "AJK Assembly removes PM Anwarul Haq as no-confidence motion passes",
     "description": "AJK Prime Minister-elect Raja Faisal Rathore and Ex-AJK PM Chaudhry Anwarul Haq. &mdash; APPThe Azad Jammu and Kashmir Legislative Assembly has successfully passed a no-confidence motion against Prime Minister Chaudhry Anwarul Haq, replacing him with Raja Faisal Rathore.The no-confidence motion...",
     "publishedAt": "2025-11-17T11:07:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358488_053010_updates.jpg",
     "imageAlt": "AJK Assembly removes PM Anwarul Haq as no-confidence motion passes",
@@ -1282,7 +1164,7 @@
     "headline": "PTI's Gohar joins others in condemning harassment of journalist Shahzeb Khanzada",
     "description": "A screengrab showing anchorperson Shahzeb Khanzada being harassed by a man during shopping in a foreign country. &mdash; X@WabbasiPakistan Tehreek-e-Insaf Chairman Barrister Gohar Ali Khan, along with other political leaders and journalists, has categorically condemned the harassment of...",
     "publishedAt": "2025-11-17T11:06:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358468_025715_updates.jpg",
     "imageAlt": "PTI's Gohar joins others in condemning harassment of journalist Shahzeb Khanzada",
@@ -1296,7 +1178,7 @@
     "headline": "DPM Dar reaches Moscow to participate in SCO summit",
     "description": "Deputy Prime Minister and Foreign Minister Ishaq Dar arrives in Moscow, Russia, November 17, 2025. &mdash; X/@ForeignOfficePkISLAMABAD: Deputy Prime Minister and Foreign Minister Ishaq Dar reached Moscow on Monday to participate in the Shanghai Cooperation Organisation Council of Heads of...",
     "publishedAt": "2025-11-17T09:32:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.721Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358447_105110_updates.jpg",
     "imageAlt": "DPM Dar reaches Moscow to participate in SCO summit",
@@ -1310,7 +1192,7 @@
     "headline": "FCC begins hearing cases after two more judges sworn in",
     "description": "FCC Chief Justice Aminuddin Khan administers the oath to Justice Rozi Khan Barrech and Justice Arshad Hussain Shah . — Geo NewsISLAMABAD: Marking a new chapter in the country's constitutional and judicial history, the Federal Constitutional Court on Monday became operational after two more...",
     "publishedAt": "2025-11-17T06:48:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.722Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-17/l_1358441_111953_updates.jpg",
     "imageAlt": "FCC begins hearing cases after two more judges sworn in",
@@ -1337,7 +1219,7 @@
     "headline": "Pakistan seeks to boost military collaboration with Jordan, says COAS Munir",
     "description": "Jordan King Abdullah , COAS Field Marshal Syed Asim Munir , and PM Shehbaz Sharif during visit to Tilla Field Firing Ranges. — ISPRRAWALPINDI: Jordanian King Abdullah II on Sunday lauded Pakistans military, noting its exceptional training, professionalism, and strong operational preparedness.He...",
     "publishedAt": "2025-11-16T16:48:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.722Z",
+    "retrievedAt": "2026-12-24T09:46:56.367Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-16/l_1358319_093032_updates.jpg",
     "imageAlt": "Pakistan seeks to boost military collaboration with Jordan, says COAS Munir",
@@ -1373,7 +1255,7 @@
     "headline": "Parliament holds exclusive right to amend Constitution: minister",
     "description": "Minister of State for Interior Talal Chaudhry addresses the press conference in Faisalabad on November 16, 2025. &mdash; Screengrab via Geo NewsMinister of State for Interior Talal Chaudhry on Sunday defended the federal government, saying only Parliament holds the exclusive right to amend the...",
     "publishedAt": "2025-11-16T14:06:07.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.722Z",
+    "retrievedAt": "2026-12-24T09:46:56.368Z",
     "suggestedCategory": "World",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-16/l_1358303_070846_updates.jpg",
     "imageAlt": "Parliament holds exclusive right to amend Constitution: minister",
@@ -1387,7 +1269,7 @@
     "headline": "President honours Jordan's king with Nishan-e-Pakistan for global peace efforts",
     "description": "President Asif Ali Zardari and Jordan's King Abdullah II ibn Al Hussein shake hands during a special investiture ceremony at the President House, Islamabad, November 16, 2025. &mdash; PIDPresident Asif Ali Zardari awarded the Nishan-e-Pakistan, Pakistan's highest civilian award, to Jordan's King...",
     "publishedAt": "2025-11-16T12:46:50.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.722Z",
+    "retrievedAt": "2026-12-24T09:46:56.368Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-16/l_1358281_065812_updates.jpg",
     "imageAlt": "President honours Jordan's king with Nishan-e-Pakistan for global peace efforts",
@@ -1414,7 +1296,7 @@
     "headline": "Karachi braces for water shortfall after Dhabeji power breakdown",
     "description": "This file photo shows Dhabeji pumping station. — Facebook/@KWSCOFFICIALTHATTA: A fresh power breakdown hit the Dhabeji pumping station on Sunday morning, halting operations in the second phase and disrupting a key supply line, the Karachi Water & Sewerage Corporation said.Karachi may face a...",
     "publishedAt": "2025-11-16T12:07:05.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.722Z",
+    "retrievedAt": "2026-12-24T09:46:56.368Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-16/l_1358266_052104_updates.jpg",
     "imageAlt": "Karachi braces for water shortfall after Dhabeji power breakdown",
@@ -1428,12 +1310,58 @@
     "headline": "Field Marshal Munir warns of Pakistan's 'firm response' to any aggression",
     "description": "Field Marshal Syed Asim Munir addresses NDU's graduating officers of the National Security and War Course at NDU on July 7, 2025. &mdash; ISPRChief of Army Staff Field Marshal Syed Asim Munir on Sunday vowed that Pakistan would respond swiftly to any act of aggression against its sovereignty.He,...",
     "publishedAt": "2025-11-16T11:42:42.000Z",
-    "retrievedAt": "2026-12-23T17:42:37.722Z",
+    "retrievedAt": "2026-12-24T09:46:56.368Z",
     "suggestedCategory": "Pakistan",
     "imageUrl": "https://www.thenews.com.pk/assets/uploads/updates/2025-11-16/l_1358265_044721_updates.jpg",
     "imageAlt": "Field Marshal Munir warns of Pakistan's 'firm response' to any aggression",
     "imageCredit": "The News International",
     "firstSeenAt": "2026-12-15T22:34:58.668Z"
+  },
+  {
+    "id": "aad6f3abf3d4",
+    "sourceName": "Geo News",
+    "sourceUrl": "https://www.geo.tv/latest/696371-pakistan-spurns-afghan-regimes-airstrike-claims-by-a-make-believe-taliban-air-force",
+    "headline": "Pakistan spurns Afghan regime's airstrike claims 'by a make-believe Taliban Air Force'",
+    "description": "Pakistani soldiers keep vigil next to newly fenced border fencing along with Afghan's Paktika province border in Angoor Adda in Pakistan's South Waziristan district on October 18, 2017. &mdash; AFP\"Hilarious claims\" reflect Taliban regime's frustration: Pakistan.Fake tweets only dent Afghan...",
+    "publishedAt": "2026-12-24T08:05:00.000Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
+    "suggestedCategory": "World",
+    "safety": {
+      "level": "review",
+      "reasons": [
+        {
+          "id": "india-pak-conflict",
+          "label": "India-Pakistan conflict / defence escalation",
+          "level": "review",
+          "matched": [
+            "airstrike"
+          ]
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-24T09:46:57.972Z"
+  },
+  {
+    "id": "28fcb1a6435c",
+    "sourceName": "Geo News",
+    "sourceUrl": "https://www.geo.tv/latest/696363-pakistan-saudi-arabia-discuss-convening-makkah-pact-meeting-amid-houthi-attacks",
+    "headline": "Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks",
+    "description": "Deputy Prime Minister and Foreign Minister Ishaq Dar meets Saudi Foreign Minister Prince Faisal bin Farhan in Islamabad, April 16, 2025. &mdash; X/@ForeignOfficePkDPM Dar, Saudi FM discuss bilateral cooperation during call: FO.Dar stresses importance of enhancing ties with Gulf...",
+    "publishedAt": "2026-12-24T07:05:00.000Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:57.972Z"
+  },
+  {
+    "id": "0ac972d30e5f",
+    "sourceName": "Geo News",
+    "sourceUrl": "https://www.geo.tv/latest/696355-governance-reforms-not-aimed-at-weakening-any-political-party-says-official",
+    "headline": "Governance reforms not aimed at weakening any political party, says official",
+    "description": "A general view of the Parliament House building in Islamabad, Pakistan April 10, 2022. — ReutersMatter couldn't be allowed to get stuck in committees: official.Says effective system needed to bridge gap between govts, citizens.Urges political parties to look beyond political positioning...",
+    "publishedAt": "2026-12-24T04:44:00.000Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:57.972Z"
   },
   {
     "id": "12450874ca6c",
@@ -1442,9 +1370,20 @@
     "headline": "AKF, NDRMF ink Rs857.8m deal to strengthen climate resilience in mountain communities",
     "description": "Aga Khan Foundation Pakistan Chief Executive Officer Akhtar Iqbal and National Disaster Risk Management Fund Chief Executive Officer Amir Khan Goraya shake hands after signing the partnership for climate resilience on December 23, 2026. — Geo News ISLAMABAD: The Aga Khan...",
     "publishedAt": "2026-12-23T17:24:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "Pakistan",
     "firstSeenAt": "2026-12-23T17:42:39.416Z"
+  },
+  {
+    "id": "60f653450fac",
+    "sourceName": "Geo News",
+    "sourceUrl": "https://www.geo.tv/latest/696276-ihc-dismisses-plea-against-sealing-of-maulana-fazls-islamabad-residence",
+    "headline": "IHC dismisses plea against sealing of Maulana Fazl's Islamabad residence",
+    "description": "Jamiat Ulema-e-Islam-Fazl chief Maulana Fazlur Rehman speaks in a video message, November 24 2026. — Screengrab via X/@juipakofficialIHC dismisses petition as \"inadmissible\".Fazl’s sons had challenged house sealing and eviction.Petitioners alleged eviction without any prior notice.<p...",
+    "publishedAt": "2026-12-23T14:22:00.000Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
+    "suggestedCategory": "Pakistan",
+    "firstSeenAt": "2026-12-24T09:46:57.972Z"
   },
   {
     "id": "a9ea12f2b0d3",
@@ -1453,7 +1392,7 @@
     "headline": "Judicial reforms aim to make justice humane, responsive to women, children: CJP",
     "description": "Chief Justice of Pakistan Justice Yahya Afridi chairs a meeting of the National Dialogue on the Service Delivery Framework for Women Facilitation Centres at the Supreme Court of Pakistan, Islamabad, on December 23, 2026. — SC website ISLAMABAD: Chief Justice of Pakistan ...",
     "publishedAt": "2026-12-23T13:16:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "Pakistan",
     "safety": {
       "level": "review",
@@ -1478,20 +1417,55 @@
     "headline": "Pakistan, Sri Lanka to establish joint working group on security cooperation",
     "description": "Interior Minister Mohsin Naqvi greets Sri Lankan counterpart Ananda Wijepala on December 23, 2026. &mdash; X/@MOIofficialGoPSri Lanka admits Pakistan&rsquo;s support during crises.Two sides agree to increase cooperation in security.Wijepala hails Pakistan&rsquo;s efforts against drug...",
     "publishedAt": "2026-12-23T12:55:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "Pakistan",
     "firstSeenAt": "2026-12-23T17:42:39.416Z"
+  },
+  {
+    "id": "12fca06eadc4",
+    "sourceName": "Geo News",
+    "sourceUrl": "https://www.geo.tv/latest/696261-pti-disowns-imran-khans-x-account-tells-ihc-it-does-not-know-who-operates-it",
+    "headline": "PTI disowns Imran Khan's X account, tells IHC it does not know who operates it",
+    "description": "PTI founder Imran Khan gestures as he speaks with Reuters during an interview in Lahore on March 17, 2023. &mdash; Reuters Gohar tells court X account is PTI founder&rsquo;s own.Court seeks Imran meeting report by January 27.Gohar&rsquo;s statement will have implications: Justice...",
+    "publishedAt": "2026-12-23T12:29:00.000Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
+    "suggestedCategory": "Pakistan",
+    "safety": {
+      "level": "review",
+      "reasons": [
+        {
+          "id": "political-legal",
+          "label": "Politicians' legal matters / political crisis",
+          "level": "review",
+          "matched": [
+            "imran khan"
+          ]
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-24T09:46:57.972Z"
   },
   {
     "id": "22ca04a67a35",
     "sourceName": "Geo News",
     "sourceUrl": "https://www.geo.tv/latest/696234-heavy-rains-snowfall-forecast-across-parts-of-country",
     "headline": "Heavy rains, snowfall forecast across parts of country",
-    "description": "Commuters walk through a market during snowfall at Skardu in Gilgit-Baltistan, December 20, 2026. &mdash; AFPRains, snowfall likely from Dec 25 to 27 in upper parts: PMD.Met Office says temperatures likely to drop by 5-7&deg;C in country.Advises tourists to avoid unnecessary travelling...",
+    "description": "Commuters walk through a market during snowfall at Skardu in Gilgit-Baltistan, December 20, 2026. &mdash; AFP The Pakistan Meteorological Department has predicted heavy rains and snowfall in parts of the country from December 25. In an advisory, the Met Office said that a...",
     "publishedAt": "2026-12-23T09:54:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "Business",
     "firstSeenAt": "2026-12-23T17:42:39.416Z"
+  },
+  {
+    "id": "320f5e921769",
+    "sourceName": "Geo News",
+    "sourceUrl": "https://www.geo.tv/latest/696222-at-least-19-terrorists-killed-as-pakistan-strikes-militant-hideouts-in-afghanistan",
+    "headline": "At least 19 terrorists killed as Pakistan strikes militant hideouts in Afghanistan",
+    "description": "This photo shows Pakistan targeting a terrorist hideout in Paktika province, Afghanistan, December 23, 2026. &mdash; Screengrab via X/@TararAttaullah Info minister says targets destroyed with precision strikes.Pakistan remains committed to regional stability: Atta Tarar.Use of...",
+    "publishedAt": "2026-12-23T07:22:00.000Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
+    "suggestedCategory": "World",
+    "firstSeenAt": "2026-12-24T09:46:57.972Z"
   },
   {
     "id": "005828f61eff",
@@ -1500,7 +1474,7 @@
     "headline": "JUI-F leader Maulana Ghafoor Haideri detained under MPO in Islamabad",
     "description": "JUI-F leader Maulana Abdul Ghafoor Haideri addresses a gathering in this undated photo. — Facebook/Maulana Abdul Ghafoor HaideriJUI-F informs NA speaker about Haideri's reported detention.Lawmaker describes Haideri's reported detention as illegal.NA speaker denies JUI-F secretary general...",
     "publishedAt": "2026-12-23T06:52:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "Pakistan",
     "firstSeenAt": "2026-12-23T09:30:14.397Z"
   },
@@ -1511,7 +1485,7 @@
     "headline": "Karachi police issue traffic plan for 13th Rajab procession",
     "description": "Participants in the main Youm-e-Ali procession pass through MA Jinnah Road in Karachi. &mdash; INP/File The Karachi traffic police have issued a traffic management plan for a procession marking the birth anniversary of Hazrat Ali , scheduled to take place on Wednesday...",
     "publishedAt": "2026-12-23T06:32:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "Pakistan",
     "firstSeenAt": "2026-12-23T09:30:14.397Z"
   },
@@ -1522,7 +1496,7 @@
     "headline": "Imran Khan undergoes dental examination in Adiala jail: sources",
     "description": "An image released by PTI shows former prime minister Imran Khan during his appearance via video-link before the Supreme Court on May 16, 2024. — PTIJail medical staff assist doctor during examination: sources.Visit arranged at jail administration's formal request: sources.Doctor leaves...",
     "publishedAt": "2026-12-23T04:48:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "World",
     "safety": {
       "level": "review",
@@ -1555,7 +1529,7 @@
     "headline": "Iran condemns attack that left four Pakistanis dead on its soil, pledges to hunt down culprits",
     "description": "Iranian Foreign Ministry spokesman Esmaeil Baqaei addresses a press conference at the Ministry of Foreign Affairs in the capital, Tehran, on February 10, 2026.— AFPFour Pakistanis killed, two injured in Dec 19 attack in Sistan-Baluchestan.Iran says probe underway; envoy coordinating...",
     "publishedAt": "2026-12-22T23:33:38.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "World",
     "firstSeenAt": "2026-12-23T09:30:14.397Z"
   },
@@ -1566,7 +1540,7 @@
     "headline": "Pakistan rejects India's 'unilateral' legislative amendments concerning IIOJK",
     "description": "An image showing the board reading \"Ministry of Foreign Affairs\" outside the office of Minstry of Foreign Affairs. &mdash; APP/FilePakistan rejects India's August 5, 2019 actions.India urged to fulfil UN Security Council obligations.FO reaffirms support for Kashmiris' right to...",
     "publishedAt": "2026-12-22T18:14:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "World",
     "firstSeenAt": "2026-12-23T17:42:39.416Z"
   },
@@ -1577,7 +1551,7 @@
     "headline": "Military action an option against India-Afghan 'terror nexus', warns defence czar",
     "description": "Defence Minister Khawaja Asif gestures during an event. &mdash; AFP/FileAfghanistan facilitating India's anti-Pakistan agenda: Asif.Defence minister says Pakistan reserves right to respond.Adds Pakistan inflicted crushing defeat on India in May 2025. Defence Minister Khawaja...",
     "publishedAt": "2026-12-22T14:59:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "World",
     "safety": {
       "level": "review",
@@ -1601,7 +1575,7 @@
     "headline": "No one will be allowed to impede national projects, vows army top brass after India-backed Reko Diq attack",
     "description": "Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir chairs 278th Corps Commanders' Conference at General Headquarters in Rawalpindi on December 22, 2026. &mdash; ISPR The military's top leadership has vowed to hold all those responsible for the...",
     "publishedAt": "2026-12-22T12:00:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.416Z",
+    "retrievedAt": "2026-12-24T09:46:57.972Z",
     "suggestedCategory": "World",
     "safety": {
       "level": "review",
@@ -1621,89 +1595,74 @@
     "firstSeenAt": "2026-12-22T17:49:19.745Z"
   },
   {
-    "id": "65cf672209ad",
-    "sourceName": "Geo News",
-    "sourceUrl": "https://www.geo.tv/latest/696076-national-emergency-inevitable-over-population-ticking-time-bomb-law-minister",
-    "headline": "National emergency inevitable over population 'ticking time bomb': law minister",
-    "description": "Federal Minister for Law and Justice Azam Nazeer Tarar addressing a press conference in Islamabad. — APP/FileLaw minister stresses extended efforts to eliminate child marriage.Effective policymaking needed for balanced population growth: Tarar.Law minister calls for increased...",
-    "publishedAt": "2026-12-22T09:55:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.417Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-22T17:49:19.745Z"
-  },
-  {
-    "id": "b2a4d6200d97",
-    "sourceName": "Geo News",
-    "sourceUrl": "https://www.geo.tv/latest/696069-naseebo-lal-viral-singing-video-at-lahore-police-station-lands-cop-behind-bars",
-    "headline": "Naseebo Lal viral singing video at Lahore police station lands cop behind bars",
-    "description": "Singer Naseebo Lal performs during an event. &mdash; Facebook/NaseboLalOfficialNaseboLalOfficial/File A police officer was arrested after a video of folk and playback singer Naseebo Lal singing inside Lahore&rsquo;s Shahdara police station went viral, it emerged on Tuesday. The...",
-    "publishedAt": "2026-12-22T09:04:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.417Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-22T09:48:16.653Z"
-  },
-  {
-    "id": "c60868ce4f9c",
-    "sourceName": "Geo News",
-    "sourceUrl": "https://www.geo.tv/latest/696063-pakistan-making-all-out-efforts-for-ceasefire-in-hormuz-bab-el-mandeb-says-pm-shehbaz-in-oman",
-    "headline": "Pakistan making all-out efforts for ceasefire in Hormuz, Bab el-Mandeb, says PM in Oman",
-    "description": "Prime Minister Shehbaz Sharif addresses the Pakistani community in Oman during his official visit on December 22, 2026. &mdash; PIDPakistan's role in US-Iran war will be written in golden words: PM.PM describes overseas Pakistanis as \"ambassadors of country\".Vows swift measures to further...",
-    "publishedAt": "2026-12-22T07:14:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.417Z",
-    "suggestedCategory": "World",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "political-legal",
-          "label": "Politicians' legal matters / political crisis",
-          "level": "review",
-          "matched": [
-            "shehbaz sharif"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-22T09:48:16.653Z"
-  },
-  {
-    "id": "508ea26cd285",
-    "sourceName": "Geo News",
-    "sourceUrl": "https://www.geo.tv/latest/696045-3-naqvi-says-consultations-will-decide-fate-of-new-provinces-amid-coalition-partners-differences",
-    "headline": "Naqvi says consultations will decide fate of new provinces amid growing coalition rifts",
-    "description": "Interior Minister Mohsin Naqvi addresses a press conference in this undated photo. — PID/File Naqvi says one suspect arrested in Lahore over country's largest call centre.Claims $250,000 recovered from arrested suspect's wallet in Lahore.Alleges NCCIA officials, staff were involved in...",
-    "publishedAt": "2026-12-21T23:18:38.000Z",
-    "retrievedAt": "2026-12-23T17:42:39.417Z",
-    "suggestedCategory": "Pakistan",
-    "firstSeenAt": "2026-12-22T09:48:16.653Z"
-  },
-  {
-    "id": "9858dc77b931",
+    "id": "c4af3c96e2f8",
     "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "publishedAt": "2026-12-23T13:37:26.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "publishedAt": "2026-12-24T08:44:03.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.564Z",
     "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-    "imageAlt": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+    "imageAlt": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T09:30:16.082Z"
+    "firstSeenAt": "2026-12-24T09:46:59.564Z"
   },
   {
-    "id": "1c381d53fee1",
+    "id": "eeae4b191d54",
     "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-    "publishedAt": "2026-12-23T16:02:19.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "publishedAt": "2026-12-23T23:54:02.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
-    "imageAlt": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+    "imageAlt": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T17:42:40.998Z"
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
+  },
+  {
+    "id": "e4b0554a261d",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "publishedAt": "2026-12-24T01:46:12.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+    "imageAlt": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
+  },
+  {
+    "id": "f090dd1b9b5c",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+    "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+    "publishedAt": "2026-12-23T19:55:03.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
+    "imageAlt": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
+  },
+  {
+    "id": "1ec61986fbe2",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "publishedAt": "2026-12-24T03:20:17.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+    "imageAlt": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
   },
   {
     "id": "c29c126588e3",
@@ -1712,12 +1671,54 @@
     "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
     "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
     "publishedAt": "2026-12-23T16:56:28.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
     "imageAlt": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
     "imageCredit": "BBC News — World",
     "firstSeenAt": "2026-12-23T17:42:40.998Z"
+  },
+  {
+    "id": "c5e982ed84a2",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Peru landslide death toll jumps as rescue efforts continue",
+    "description": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+    "publishedAt": "2026-12-24T03:38:18.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+    "imageAlt": "Peru landslide death toll jumps as rescue efforts continue",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
+  },
+  {
+    "id": "1c381d53fee1",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+    "publishedAt": "2026-12-23T16:02:19.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+    "imageAlt": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-23T17:42:40.998Z"
+  },
+  {
+    "id": "3f0b8406d023",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Singapore bus driver shot dead by police after dramatic expressway chase",
+    "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+    "publishedAt": "2026-12-24T04:06:39.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
+    "imageAlt": "Singapore bus driver shot dead by police after dramatic expressway chase",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
   },
   {
     "id": "2ff1eafe89a0",
@@ -1726,10 +1727,24 @@
     "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
     "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
     "publishedAt": "2026-12-23T12:36:17.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
     "imageAlt": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-23T17:42:40.998Z"
+  },
+  {
+    "id": "15e0c5dacc31",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "publishedAt": "2026-12-23T16:54:36.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+    "imageAlt": "Finland says unmanned object shot down after crossing eastern border with Russia",
     "imageCredit": "BBC News — World",
     "firstSeenAt": "2026-12-23T17:42:40.998Z"
   },
@@ -1740,26 +1755,12 @@
     "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
     "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
     "publishedAt": "2026-12-23T08:03:46.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
     "imageAlt": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
     "imageCredit": "BBC News — World",
     "firstSeenAt": "2026-12-23T09:30:16.082Z"
-  },
-  {
-    "id": "15e0c5dacc31",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-    "publishedAt": "2026-12-23T16:54:36.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
-    "imageAlt": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T17:42:40.998Z"
   },
   {
     "id": "3a3151ff2ce5",
@@ -1768,7 +1769,7 @@
     "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
     "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
     "publishedAt": "2026-12-23T15:26:37.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
     "imageAlt": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -1795,7 +1796,7 @@
     "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
     "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
     "publishedAt": "2026-12-23T11:09:01.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
     "imageAlt": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -1809,26 +1810,12 @@
     "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
     "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
     "publishedAt": "2026-12-23T10:54:54.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
     "imageAlt": "Trump confirms deal to sell historic property near White House to his library foundation",
     "imageCredit": "BBC News — World",
     "firstSeenAt": "2026-12-22T17:49:21.459Z"
-  },
-  {
-    "id": "b5fd7e8ea766",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Dozens killed in second deadly mudslide in Peru in a week",
-    "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-    "publishedAt": "2026-12-23T10:18:51.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-    "imageAlt": "Dozens killed in second deadly mudslide in Peru in a week",
-    "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T17:42:40.998Z"
   },
   {
     "id": "26f4f8adceb8",
@@ -1837,7 +1824,7 @@
     "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
     "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
     "publishedAt": "2026-12-23T01:18:57.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
     "imageAlt": "India-Bangladesh tensions simmer as Hasina signals bid to return",
@@ -1851,7 +1838,7 @@
     "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
     "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
     "publishedAt": "2026-12-23T08:04:26.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
     "imageAlt": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
@@ -1865,7 +1852,7 @@
     "headline": "SpaceX makes historic double catch of Starship rocket",
     "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
     "publishedAt": "2026-12-22T20:13:34.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
     "imageAlt": "SpaceX makes historic double catch of Starship rocket",
@@ -1879,7 +1866,7 @@
     "headline": "Somalia's national airline is back, but for how long can it stay airborne?",
     "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
     "publishedAt": "2026-12-23T00:23:56.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg",
     "imageAlt": "Somalia's national airline is back, but for how long can it stay airborne?",
@@ -1893,7 +1880,7 @@
     "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
     "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
     "publishedAt": "2026-12-23T03:03:02.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
     "imageAlt": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -1901,98 +1888,30 @@
     "firstSeenAt": "2026-12-23T09:30:16.082Z"
   },
   {
-    "id": "5babe382e665",
+    "id": "71033a3c85b4",
     "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-    "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "publishedAt": "2026-12-22T22:17:03.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "sourceUrl": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "The complicated politics of Clint Eastwood",
+    "description": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+    "publishedAt": "2026-12-23T22:56:45.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
-    "imageAlt": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
+    "imageAlt": "The complicated politics of Clint Eastwood",
     "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-22T17:49:21.459Z"
-  },
-  {
-    "id": "df19084e6a4a",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-    "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-    "publishedAt": "2026-12-22T16:41:08.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
-    "suggestedCategory": "Sports",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-    "imageAlt": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-    "imageCredit": "BBC News — World",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "judiciary",
-          "label": "Judiciary / courts in sensitive matters",
-          "level": "review",
-          "matched": [
-            "supreme court"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-22T17:49:21.459Z"
-  },
-  {
-    "id": "7e95f34deb94",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "What we know about Ukraine's new ballistic missile",
-    "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "publishedAt": "2026-12-22T20:04:03.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-    "imageAlt": "What we know about Ukraine's new ballistic missile",
-    "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T09:30:16.082Z"
-  },
-  {
-    "id": "abfa23b094ea",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "India bans foreigners from joining anti-government protests",
-    "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-    "publishedAt": "2026-12-22T07:46:08.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
-    "imageAlt": "India bans foreigners from joining anti-government protests",
-    "imageCredit": "BBC News — World",
-    "safety": {
-      "level": "review",
-      "reasons": [
-        {
-          "id": "political-legal",
-          "label": "Politicians' legal matters / political crisis",
-          "level": "review",
-          "matched": [
-            "imran khan"
-          ]
-        }
-      ]
-    },
-    "firstSeenAt": "2026-12-22T09:48:18.317Z"
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
   },
   {
     "id": "4a3c05f6cf4e",
     "sourceName": "BBC News — World",
     "sourceUrl": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
     "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
     "publishedAt": "2026-12-23T14:08:12.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.998Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
-    "imageAlt": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "imageAlt": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
     "imageCredit": "BBC News — World",
     "firstSeenAt": "2026-12-23T17:42:40.998Z"
   },
@@ -2003,7 +1922,7 @@
     "headline": "Inside Trump's $25m deal to buy American Red Cross building",
     "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
     "publishedAt": "2026-12-22T23:17:10.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
     "imageAlt": "Inside Trump's $25m deal to buy American Red Cross building",
@@ -2011,18 +1930,46 @@
     "firstSeenAt": "2026-12-23T09:30:16.083Z"
   },
   {
-    "id": "8f86062998c0",
+    "id": "1e531aab050a",
     "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Inside the fight to stop Ebola spreading in DR Congo",
-    "description": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-    "publishedAt": "2026-12-22T07:35:32.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "description": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+    "publishedAt": "2026-12-23T23:00:48.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
-    "imageAlt": "Inside the fight to stop Ebola spreading in DR Congo",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+    "imageAlt": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
     "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-22T17:49:21.459Z"
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
+  },
+  {
+    "id": "e350640f3791",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+    "description": "Japan has its version of Christmas - with lights, cake and, often, a date",
+    "publishedAt": "2026-12-23T23:00:52.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
+    "imageAlt": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
+  },
+  {
+    "id": "1914c5cf08f5",
+    "sourceName": "BBC News — World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&amp;at_campaign=rss",
+    "headline": "The doctor taking on India's healthcare giants to save children",
+    "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+    "publishedAt": "2026-12-23T22:54:43.000Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
+    "suggestedCategory": "World",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab14/live/af3d96c0-ff7d-11f1-83aa-1be806eb3ef7.jpg",
+    "imageAlt": "The doctor taking on India's healthcare giants to save children",
+    "imageCredit": "BBC News — World",
+    "firstSeenAt": "2026-12-24T09:46:59.565Z"
   },
   {
     "id": "1eb4edc105f5",
@@ -2031,7 +1978,7 @@
     "headline": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
     "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
     "publishedAt": "2026-12-23T00:36:26.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
     "imageAlt": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
@@ -2045,52 +1992,10 @@
     "headline": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
     "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
     "publishedAt": "2026-12-23T00:24:28.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
+    "retrievedAt": "2026-12-24T09:46:59.565Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
     "imageAlt": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-    "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T17:42:40.999Z"
-  },
-  {
-    "id": "28442cbd3630",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "publishedAt": "2026-12-22T06:00:17.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
-    "imageAlt": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T17:42:40.999Z"
-  },
-  {
-    "id": "6109d406a4f4",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-    "description": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-    "publishedAt": "2026-12-22T00:34:03.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e8b/live/9d8f2050-ed77-11f1-85fa-2f5ea19ff05f.jpg",
-    "imageAlt": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-    "imageCredit": "BBC News — World",
-    "firstSeenAt": "2026-12-23T17:42:40.999Z"
-  },
-  {
-    "id": "acad258301a1",
-    "sourceName": "BBC News — World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
-    "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-    "publishedAt": "2026-12-22T12:25:25.000Z",
-    "retrievedAt": "2026-12-23T17:42:40.999Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-    "imageAlt": "Hydropower project threatens one of India's richest biodiversity hotspots",
     "imageCredit": "BBC News — World",
     "firstSeenAt": "2026-12-23T17:42:40.999Z"
   },
@@ -2101,38 +2006,10 @@
     "headline": "Pet owners given more information on vet costs as reforms kick in",
     "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
     "publishedAt": "2026-12-23T15:14:00.000Z",
-    "retrievedAt": "2026-12-23T17:42:42.514Z",
+    "retrievedAt": "2026-12-24T09:47:01.088Z",
     "suggestedCategory": "World",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
     "imageAlt": "Pet owners given more information on vet costs as reforms kick in",
-    "imageCredit": "BBC News — Business",
-    "firstSeenAt": "2026-12-23T17:42:42.514Z"
-  },
-  {
-    "id": "34aa327a2272",
-    "sourceName": "BBC News — Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Why new US chip controls will be all but impossible to enforce",
-    "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "publishedAt": "2026-12-23T09:57:01.000Z",
-    "retrievedAt": "2026-12-23T17:42:42.514Z",
-    "suggestedCategory": "World",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-    "imageAlt": "Why new US chip controls will be all but impossible to enforce",
-    "imageCredit": "BBC News — Business",
-    "firstSeenAt": "2026-12-23T17:42:42.514Z"
-  },
-  {
-    "id": "98779ae9a3e4",
-    "sourceName": "BBC News — Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&amp;at_campaign=rss",
-    "headline": "Festive 1p supermarket veg sale causes farmer fury",
-    "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "publishedAt": "2026-12-22T15:02:11.000Z",
-    "retrievedAt": "2026-12-23T17:42:42.514Z",
-    "suggestedCategory": "Business",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-    "imageAlt": "Festive 1p supermarket veg sale causes farmer fury",
     "imageCredit": "BBC News — Business",
     "firstSeenAt": "2026-12-23T17:42:42.514Z"
   }
