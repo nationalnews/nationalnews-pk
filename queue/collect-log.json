@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-30T18:13:52.491Z",
+  "runAt": "2026-12-31T10:07:36.138Z",
   "sourceResults": [
     {
       "source": "Dawn News",
@@ -19,7 +19,7 @@
     {
       "source": "BBC News — World",
       "ok": true,
-      "items": 32
+      "items": 30
     },
     {
       "source": "BBC News — Business",
@@ -32,11 +32,11 @@
       "items": 25
     }
   ],
-  "freshCandidates": 192,
+  "freshCandidates": 186,
   "totalQueued": 120,
   "safety": {
     "policyVersion": 1,
     "blockedDropped": 1,
-    "reviewFlagged": 37
+    "reviewFlagged": 38
   }
 }
